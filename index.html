@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birth, Labor &amp; Newborn Care — Interactive Learning Hub</title>
+  <meta name="description" content="A unified, visual learning hub and interactive checklist covering Labor Management Class pointers, Pre-Hospital Couple Decisions & Hospital Timing, and Nurse-Verified Post-Birth & Newborn Care.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">🌿</span>
+        <span>Birth &amp; Newborn Hub</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Overview</a></li>
+        <li><a href="labor-class.html">1. Labor Class</a></li>
+        <li><a href="couple-decisions.html">2. Couple Decisions</a></li>
+        <li><a href="post-birth-care.html">3. Post-Birth &amp; Baby</a></li>
+        <li><a href="checklist.html">✓ Final Checklist</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false">🌙 2 a.m. Night</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Toggle menu">☰ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">3 Guides · 1 Unified Playbook · Interactive Checklist</span>
+      <h1>Prepare for Labor, Birth &amp; the First 28 Days Together</h1>
+      <p class="hero-lead">
+        Everything from your three source guides—organized into visual, easy-to-navigate study pages and one persistent master checklist you can track together from Week 28 through the first month home.
+      </p>
+      <div class="hero-meta">
+        <a class="btn btn--primary" href="labor-class.html">Start Learning (Guide 1) →</a>
+        <a class="btn btn--clay" href="checklist.html">Open Final Checklist</a>
+        <a class="btn btn--secondary" href="#red-flags">🚨 Quick Red Flags</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container page-shell--wide">
+    <!-- Live Checklist Progress Widget -->
+    <section class="section" aria-labelledby="progress-heading">
+      <div class="card" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1.25rem; background: linear-gradient(135deg, var(--surface) 0%, var(--sage-soft) 100%); border-color: var(--sage-border);">
+        <div style="flex:1; min-width:260px;">
+          <div class="section-kicker" style="color:var(--sage);">Your Readiness Snapshot</div>
+          <h2 id="progress-heading" style="margin-bottom:0.35rem; font-size:1.35rem;">Interactive Master Checklist Progress</h2>
+          <p id="hub-progress-text" style="margin-bottom:0.65rem; color:var(--ink-muted); font-size:0.93rem;">
+            Track couple decisions, hospital bags, home staging, and newborn safety items—saved automatically in your browser.
+          </p>
+          <div class="progress-track" aria-label="Checklist completion">
+            <div class="progress-fill" id="hub-progress-bar" style="width: 0%;"></div>
+          </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:0.5rem; align-items:flex-end;">
+          <div id="hub-decision-pill" class="pill pill--amber">0 / 12 Couple Decisions Aligned</div>
+          <a class="btn btn--primary btn--sm" href="checklist.html">Continue Checklist →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- What Each of the 3 Links Contains -->
+    <section class="section" aria-labelledby="guides-heading">
+      <div class="section-header">
+        <div class="section-kicker">What Each Guide Covers</div>
+        <h2 id="guides-heading">Three Pillars of Your Birth &amp; Newborn Preparation</h2>
+        <p style="color:var(--ink-muted); max-width:70ch;">
+          Each card summarizes what the original link contains, highlights the visual diagrams and tables inside, and takes you straight into the interactive study page.
+        </p>
+      </div>
+
+      <div class="card-grid cols-3">
+        <!-- Guide 1 -->
+        <article class="card card--interactive" style="display:flex; flex-direction:column; justify-content:space-between; border-top: 4px solid var(--sage);">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+              <span class="pill pill--sage">Guide 01 · Learn Physiology</span>
+              <span style="font-size:0.8rem; color:var(--ink-soft);">12 Intervals · 121 min</span>
+            </div>
+            <h3>Labor Management Class (10-Minute Pointers)</h3>
+            <p style="font-size:0.92rem; color:var(--ink-muted);">
+              A complete chronological breakdown of the 14 Nov labor management session—from pelvis anatomy and optimal fetal positioning to labor hormones, induction methods, episiotomy degrees, and perineal massage.
+            </p>
+            <ul style="font-size:0.88rem; color:var(--ink-muted); margin-bottom:1.1rem;">
+              <li><strong>Anatomy &amp; Posture:</strong> 3 pelvic levels, OA vs. OP positions, birth ball sizing &amp; left-side sleep after week 34.</li>
+              <li><strong>Labor Mechanics:</strong> Braxton Hicks vs. true labor, TACO water-breaking check, Stage 1 phases, 60-sec contraction waves &amp; 7 cardinal movements.</li>
+              <li><strong>Hormones &amp; Clinical Clarity:</strong> Oxytocin vs. Cortisol vs. Pitocin, 7 C-section layers, Bishop Score, 4 induction methods &amp; 3-to-9 o'clock perineal massage.</li>
+            </ul>
+          </div>
+          <div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:1rem;">
+              <span class="tag-mini">Pelvis &amp; OA/OP SVG</span>
+              <span class="tag-mini">Wave Curve</span>
+              <span class="tag-mini">Bishop Score</span>
+              <span class="tag-mini">Massage Clock</span>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+              <a class="btn btn--primary btn--sm" href="labor-class.html">Explore Guide 1 →</a>
+              <a class="pill" href="https://docs.google.com/document/d/16xLaT6SbD8fjGFOXt_jYjKgMzdCr-soVgCyugvxoG4s/edit?tab=t.0#heading=h.isyew6upnsse" target="_blank" rel="noopener">Source Doc ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Guide 2 -->
+        <article class="card card--interactive" style="display:flex; flex-direction:column; justify-content:space-between; border-top: 4px solid var(--clay);">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+              <span class="pill pill--clay">Guide 02 · Align &amp; Time</span>
+              <span style="font-size:0.8rem; color:var(--ink-soft);">Week 34 OB/GYN</span>
+            </div>
+            <h3>Pre-Hospital Couple Decisions &amp; Hospital Timing</h3>
+            <p style="font-size:0.92rem; color:var(--ink-muted);">
+              Your merged decision guide to align on as a couple and confirm with your OB/GYN around week 34, paired with a traffic-light protocol on exactly when to stay home, head in, or rush immediately.
+            </p>
+            <ul style="font-size:0.88rem; color:var(--ink-muted); margin-bottom:1.1rem;">
+              <li><strong>4 Couple Decision Pillars:</strong> Pain &amp; epidural cutoff (3–6 cm), C-section &amp; labor room boundaries, Delayed Cord Clamping vs. Stem Cell Banking, Partner's Transition role.</li>
+              <li><strong>Hospital Timing Triage:</strong> Green (Stay Home), Amber (5-1-1 / heavy traffic early leave / clear water), Red (Rush Immediately warning signs).</li>
+              <li><strong>Interactive Alignment Tracker:</strong> Mark each topic as Aligned or Ask OB/GYN with personal notes.</li>
+            </ul>
+          </div>
+          <div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:1rem;">
+              <span class="tag-mini">Decision Tracker</span>
+              <span class="tag-mini">Traffic-Light Triage</span>
+              <span class="tag-mini">5 Labor Essentials</span>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+              <a class="btn btn--clay btn--sm" href="couple-decisions.html">Explore Guide 2 →</a>
+              <a class="pill" href="https://docs.google.com/document/d/1fAUVRySTUud9xkx1k8XBAOSWd__eJBWWwifeDvO8piM/edit?tab=t.0#heading=h.yyhdjbg9au8e" target="_blank" rel="noopener">Source Doc ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Guide 3 -->
+        <article class="card card--interactive" style="display:flex; flex-direction:column; justify-content:space-between; border-top: 4px solid var(--sky);">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+              <span class="pill pill--sky">Guide 03 · Post-Birth Care</span>
+              <span style="font-size:0.8rem; color:var(--ink-soft);">27 Videos · 2 RNs</span>
+            </div>
+            <h3>Post-Birth &amp; Newborn Care Master Guide</h3>
+            <p style="font-size:0.92rem; color:var(--ink-muted);">
+              Nurse-verified synthesis of Mama Nurse Tina, Kara the Baby Nurse, and <em>Why Didn't I Learn All This Parent Stuff Sooner?</em>—covering postpartum recovery, safe sleep, baby handling, and sleep-saving systems.
+            </p>
+            <ul style="font-size:0.88rem; color:var(--ink-muted); margin-bottom:1.1rem;">
+              <li><strong>Mother Recovery:</strong> Bathroom basket, Mommy Mobile Unit, first poop &amp; C-section care, 28-day lochia &amp; milestone chart.</li>
+              <li><strong>Newborn Playbook:</strong> ABC safe sleep schematic, night-shift blueprints, Back-to-Sleep ladder, 13 holding/burping/nursing postures &amp; Triangle-Test bottles.</li>
+              <li><strong>Filterable Gear Matrix &amp; Videos:</strong> Product timing table, safety skip list, Tina vs. Kara nuances &amp; 27 curated YouTube links.</li>
+            </ul>
+          </div>
+          <div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:1rem;">
+              <span class="tag-mini">28-Day SVG Chart</span>
+              <span class="tag-mini">Safe-Sleep Room</span>
+              <span class="tag-mini">Product Matrix</span>
+              <span class="tag-mini">27 Videos</span>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+              <a class="btn btn--primary btn--sm" href="post-birth-care.html">Explore Guide 3 →</a>
+              <a class="pill" href="https://share.gemini.google/mY6FnUUEVYDa" target="_blank" rel="noopener">Gemini Share ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Visual End-to-End Journey Roadmap -->
+    <section class="section" aria-labelledby="roadmap-heading">
+      <div class="section-header">
+        <div class="section-kicker">Chronological Overview</div>
+        <h2 id="roadmap-heading">Your Week-by-Week Birth &amp; Postpartum Roadmap</h2>
+      </div>
+
+      <figure class="diagram-card">
+        <svg viewBox="0 0 1040 245" role="img" aria-label="Chronological roadmap from Week 28 scans to Day 28 postpartum">
+          <defs>
+            <linearGradient id="roadGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#2b6757"/>
+              <stop offset="50%" stop-color="#c26243"/>
+              <stop offset="100%" stop-color="#255c82"/>
+            </linearGradient>
+          </defs>
+          <!-- Track line -->
+          <line x1="70" y1="88" x2="970" y2="88" stroke="url(#roadGrad)" stroke-width="5" stroke-linecap="round"/>
+
+          <!-- Node 1 -->
+          <g transform="translate(85, 88)">
+            <circle r="16" fill="#2b6757"/>
+            <text y="5" text-anchor="middle" fill="#fff" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">1</text>
+            <text y="-28" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Weeks 28–32</text>
+            <text y="36" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Fetal Position</text>
+            <text y="53" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Check cephalic/OA scan</text>
+            <text y="68" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Birth ball &amp; upright posture</text>
+            <text y="83" text-anchor="middle" fill="#2b6757" font-size="10" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Guide 1</text>
+          </g>
+
+          <!-- Node 2 -->
+          <g transform="translate(260, 88)">
+            <circle r="16" fill="#2b6757"/>
+            <text y="5" text-anchor="middle" fill="#fff" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">2</text>
+            <text y="-28" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Week 34</text>
+            <text y="36" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">OB/GYN Align</text>
+            <text y="53" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Confirm couple decisions</text>
+            <text y="68" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Left sleep &amp; perineal massage</text>
+            <text y="83" text-anchor="middle" fill="#c26243" font-size="10" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Guides 1 &amp; 2</text>
+          </g>
+
+          <!-- Node 3 -->
+          <g transform="translate(435, 88)">
+            <circle r="16" fill="#c26243"/>
+            <text y="5" text-anchor="middle" fill="#fff" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">3</text>
+            <text y="-28" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">~2 Weeks Out</text>
+            <text y="36" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Stage Home &amp; Bags</text>
+            <text y="53" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Mucus plug window &amp; files</text>
+            <text y="68" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Bathroom basket &amp; car seat</text>
+            <text y="83" text-anchor="middle" fill="#c26243" font-size="10" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Guides 2 &amp; 3</text>
+          </g>
+
+          <!-- Node 4 -->
+          <g transform="translate(610, 88)">
+            <circle r="16" fill="#c26243"/>
+            <text y="5" text-anchor="middle" fill="#fff" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">4</text>
+            <text y="-28" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Labor Day</text>
+            <text y="36" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">5-1-1 &amp; TACO</text>
+            <text y="53" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Protect oxytocin, low cortisol</text>
+            <text y="68" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Arrive before Transition</text>
+            <text y="83" text-anchor="middle" fill="#2b6757" font-size="10" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Guides 1 &amp; 2</text>
+          </g>
+
+          <!-- Node 5 -->
+          <g transform="translate(785, 88)">
+            <circle r="16" fill="#255c82"/>
+            <text y="5" text-anchor="middle" fill="#fff" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">5</text>
+            <text y="-28" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">First 24 Hours</text>
+            <text y="36" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Golden Hour</text>
+            <text y="53" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Bare skin-to-skin &amp; 1st feed</text>
+            <text y="68" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Delayed cord &amp; bath ≥24h</text>
+            <text y="83" text-anchor="middle" fill="#255c82" font-size="10" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Guides 2 &amp; 3</text>
+          </g>
+
+          <!-- Node 6 -->
+          <g transform="translate(955, 88)">
+            <circle r="16" fill="#255c82"/>
+            <text y="5" text-anchor="middle" fill="#fff" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">6</text>
+            <text y="-28" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Days 1–28 Home</text>
+            <text y="36" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Recover &amp; Sleep</text>
+            <text y="53" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Night shifts &amp; ABC safe sleep</text>
+            <text y="68" text-anchor="middle" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">5 S's, tummy time &amp; lochia check</text>
+            <text y="83" text-anchor="middle" fill="#255c82" font-size="10" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Guide 3</text>
+          </g>
+        </svg>
+        <figcaption>
+          <strong>How to use this site:</strong> Read <a href="labor-class.html">Guide 1</a> to understand how birth works, review <a href="couple-decisions.html">Guide 2</a> together before your Week 34 OB/GYN visit, study <a href="post-birth-care.html">Guide 3</a> to pre-stage home recovery &amp; newborn routines, and check off every item in the <a href="checklist.html">Final Master Checklist</a>.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Emergency Quick Reference Strip -->
+    <section class="section" id="red-flags" aria-labelledby="red-flags-heading">
+      <div class="callout callout--rose">
+        <div class="callout-title" id="red-flags-heading">🚨 Always-Visible Red Flags (Call Doctor / Emergency Immediately)</div>
+        <div class="card-grid cols-3" style="margin-top:0.75rem;">
+          <div>
+            <h4>Before &amp; During Labor</h4>
+            <ul style="font-size:0.88rem; margin-bottom:0;">
+              <li>Water breaks <strong>red</strong> (active bleeding), <strong>brown</strong> (retroplacental bleeding), <strong>green/black</strong> (meconium), or <strong>foul-smelling</strong>.</li>
+              <li>Any drop or noticeable change in baby's movements.</li>
+              <li>Bright red bleeding heavier than spotting, severe constant belly pain, fever, severe headache, or vision changes.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Postpartum Mother</h4>
+            <ul style="font-size:0.88rem; margin-bottom:0;">
+              <li>Soaking <strong>1–2 pads every 1–2 hours</strong> or firm clots larger than a ping-pong/golf ball.</li>
+              <li>Preeclampsia signs: BP ≥140/90, sudden severe headache, vision changes, right upper belly pain, sudden swelling.</li>
+              <li>Chest pain, shortness of breath, fainting, fever/chills, foul discharge, mastitis lump, or hot/red/swollen calf.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Newborn Infant</h4>
+            <ul style="font-size:0.88rem; margin-bottom:0;">
+              <li><strong>Any fever in a baby ≤3 months old</strong> requires immediate medical evaluation.</li>
+              <li>Umbilical stump redness, yellow/green pus, tenderness, or still attached past 3 weeks.</li>
+              <li>Inconsolable crying, breathing distress, or inability to wake/feed adequately.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Birth, Labor &amp; Newborn Care Learning Hub</strong> · Informational study guide &amp; personal preparation checklist. Always confirm clinical decisions with your OB/GYN and pediatrician.
+      </div>
+      <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+        <a href="labor-class.html">Labor Class</a>
+        <a href="couple-decisions.html">Couple Decisions</a>
+        <a href="post-birth-care.html">Post-Birth Care</a>
+        <a href="checklist.html">Final Checklist</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/checklist-data.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const builtInItems = (window.BNC_CHECKLIST_PHASES || []).flatMap((p) => p.items);
+      let customItems = [];
+      try {
+        customItems = JSON.parse(localStorage.getItem(window.BNCHub.CUSTOM_ITEMS_KEY) || "[]");
+      } catch {
+        customItems = [];
+      }
+      const allIds = [...builtInItems, ...customItems].map((i) => i.id);
+      const totalItems = allIds.length;
+      const TOTAL_DECISIONS = 12;
+      const checks = window.BNCHub.getChecklistState();
+      const doneCount = allIds.filter((id) => !!checks[id]).length;
+      const pct = totalItems ? Math.min(100, Math.round((doneCount / totalItems) * 100)) : 0;
+
+      const bar = document.getElementById("hub-progress-bar");
+      const txt = document.getElementById("hub-progress-text");
+      if (bar) bar.style.width = pct + "%";
+      if (txt) {
+        txt.textContent = doneCount > 0
+          ? `${doneCount} of ${totalItems} checklist items completed (${pct}%). Progress is saved locally on this device.`
+          : `0 of ${totalItems} checklist items checked yet. Start checking off decisions, hospital bags, and home prep!`;
+      }
+
+      const decisions = window.BNCHub.getDecisionsState();
+      const aligned = Object.values(decisions).filter((d) => d && d.status === "aligned").length;
+      const pill = document.getElementById("hub-decision-pill");
+      if (pill) {
+        pill.textContent = `${aligned} / ${TOTAL_DECISIONS} Couple Decisions Aligned`;
+        if (aligned === TOTAL_DECISIONS) {
+          pill.className = "pill pill--sage";
+        }
+      }
+    });
+  </script>
+</body>
+</html>

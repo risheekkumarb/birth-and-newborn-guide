@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Interactive Master Checklist | Birth &amp; Newborn Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">🌿</span>
+        <span>Birth &amp; Newborn Hub</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="labor-class.html">1. Labor Class</a></li>
+        <li><a href="couple-decisions.html">2. Couple Decisions</a></li>
+        <li><a href="post-birth-care.html">3. Post-Birth &amp; Baby</a></li>
+        <li><a href="checklist.html" aria-current="page">✓ Final Checklist</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false">🌙 2 a.m. Night</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false">☰ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Unified Action Plan · Auto-Saved Locally</span>
+      <h1>Final Birth, Hospital &amp; Newborn Master Checklist</h1>
+      <p class="hero-lead">
+        Every couple decision, home-staging task, hospital bag item, labor protocol, and first-28-days care rule from all three guides—organized chronologically with persistent progress tracking, custom items, and print/PDF export.
+      </p>
+      <div class="hero-meta no-print">
+        <button type="button" class="btn btn--primary btn--sm" onclick="window.print()">🖨️ Print / Save PDF</button>
+        <button type="button" class="btn btn--secondary btn--sm" id="export-btn">⬇ Export Progress (JSON)</button>
+        <label class="btn btn--secondary btn--sm" style="cursor:pointer;">
+          ⬆ Import Progress
+          <input type="file" id="import-input" accept="application/json" style="display:none;">
+        </label>
+        <button type="button" class="icon-btn" id="reset-btn">↺ Reset All</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container page-shell--wide">
+    <!-- Overall Progress Card -->
+    <section class="section" style="margin-bottom:1.75rem;">
+      <div class="card" style="background:linear-gradient(135deg, var(--surface) 0%, var(--sage-soft) 100%); border-color:var(--sage-border);">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:1rem; margin-bottom:0.75rem;">
+          <div>
+            <div class="section-kicker" style="color:var(--sage);">Overall Readiness</div>
+            <h2 id="overall-title" style="margin:0; font-size:1.5rem;">0 / 0 Completed (0%)</h2>
+          </div>
+          <div id="phase-pills" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="overall-bar" style="width:0%;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Controls: Search + Filters + Add Custom Item -->
+    <section class="section no-print" style="margin-bottom:1.75rem;">
+      <div class="card">
+        <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; justify-content:space-between; margin-bottom:0.9rem;">
+          <input type="search" id="chk-search" class="search-input" placeholder="Search checklist items (e.g. TACO, car seat, peri bottle)..." aria-label="Search checklist items">
+          <div class="filter-bar" id="status-filters" style="margin-bottom:0;">
+            <button type="button" class="filter-chip active" data-state="all">All</button>
+            <button type="button" class="filter-chip" data-state="todo">Remaining</button>
+            <button type="button" class="filter-chip" data-state="done">Completed</button>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="tag-filters" style="margin-bottom:0.95rem;">
+          <button type="button" class="filter-chip active" data-tag="all">All Categories</button>
+          <button type="button" class="filter-chip" data-tag="decision">Decisions</button>
+          <button type="button" class="filter-chip" data-tag="packing">Packing &amp; Gear</button>
+          <button type="button" class="filter-chip" data-tag="sleep">🌙 Sleep-Savers</button>
+          <button type="button" class="filter-chip" data-tag="mom">Mom</button>
+          <button type="button" class="filter-chip" data-tag="infant">Infant</button>
+          <button type="button" class="filter-chip" data-tag="partner">Partner</button>
+        </div>
+
+        <!-- Add Custom Item Form -->
+        <form id="custom-item-form" style="display:flex; flex-wrap:wrap; gap:0.5rem; padding-top:0.9rem; border-top:1px dashed var(--border);">
+          <input type="text" id="custom-title" class="decision-note" placeholder="Add your own personal checklist item (e.g., Pack hospital insurance card &amp; OB phone number)..." required style="flex:2; min-width:240px;">
+          <select id="custom-phase" class="decision-note" style="flex:0 1 210px;" aria-label="Choose phase">
+            <option value="phase-1">Phase 1: Weeks 28–34</option>
+            <option value="phase-2">Phase 2: Stage Home</option>
+            <option value="phase-3">Phase 3: Hospital Bag</option>
+            <option value="phase-4">Phase 4: Labor Day</option>
+            <option value="phase-5">Phase 5: First 28 Days</option>
+          </select>
+          <button type="submit" class="btn btn--primary btn--sm">+ Add Item</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Checklist Phases Render Container -->
+    <div id="checklist-root"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Final Master Checklist</strong> · Saved automatically in your browser's local storage. Use Export/Import to sync between partners' phones.</div>
+      <div style="display:flex; gap:1rem;">
+        <a href="index.html">Overview</a>
+        <a href="labor-class.html">Labor Class</a>
+        <a href="couple-decisions.html">Couple Decisions</a>
+        <a href="post-birth-care.html">Post-Birth Care</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/checklist-data.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const root = document.getElementById("checklist-root");
+      const overallTitle = document.getElementById("overall-title");
+      const overallBar = document.getElementById("overall-bar");
+      const phasePills = document.getElementById("phase-pills");
+      const searchInput = document.getElementById("chk-search");
+
+      let checkedMap = window.BNCHub.getChecklistState();
+      let customItems = [];
+      try {
+        customItems = JSON.parse(localStorage.getItem(window.BNCHub.CUSTOM_ITEMS_KEY) || "[]");
+      } catch {
+        customItems = [];
+      }
+
+      let stateFilter = "all";
+      let tagFilter = "all";
+      let query = "";
+
+      function saveCustom() {
+        localStorage.setItem(window.BNCHub.CUSTOM_ITEMS_KEY, JSON.stringify(customItems));
+      }
+
+      function getAllPhasesWithCustom() {
+        return window.BNC_CHECKLIST_PHASES.map((phase) => {
+          const extras = customItems.filter((c) => c.phaseId === phase.id);
+          return { ...phase, items: [...phase.items, ...extras] };
+        });
+      }
+
+      const TAG_LABELS = {
+        decision: "Decision",
+        packing: "Packing",
+        sleep: "Sleep-Saver",
+        mom: "Mom",
+        infant: "Infant",
+        partner: "Partner",
+        custom: "Custom"
+      };
+
+      function render() {
+        const phases = getAllPhasesWithCustom();
+        let totalAll = 0;
+        let doneAll = 0;
+
+        phasePills.innerHTML = "";
+        root.innerHTML = "";
+
+        phases.forEach((phase, idx) => {
+          const phaseTotal = phase.items.length;
+          const phaseDone = phase.items.filter((i) => !!checkedMap[i.id]).length;
+          totalAll += phaseTotal;
+          doneAll += phaseDone;
+
+          const pPill = document.createElement("a");
+          pPill.href = "#" + phase.id;
+          pPill.className = phaseDone === phaseTotal && phaseTotal > 0 ? "pill pill--sage" : "pill";
+          pPill.textContent = `P${idx + 1}: ${phaseDone}/${phaseTotal}`;
+          phasePills.appendChild(pPill);
+
+          // Filter items for display
+          const visibleItems = phase.items.filter((item) => {
+            const isDone = !!checkedMap[item.id];
+            if (stateFilter === "done" && !isDone) return false;
+            if (stateFilter === "todo" && isDone) return false;
+            if (tagFilter !== "all" && !(item.tags || []).includes(tagFilter)) return false;
+            if (query) {
+              const hay = (item.title + " " + (item.detail || "")).toLowerCase();
+              if (!hay.includes(query)) return false;
+            }
+            return true;
+          });
+
+          if (visibleItems.length === 0 && (query || stateFilter !== "all" || tagFilter !== "all")) {
+            return;
+          }
+
+          const sec = document.createElement("section");
+          sec.className = "section";
+          sec.id = phase.id;
+
+          const pctPhase = phaseTotal ? Math.round((phaseDone / phaseTotal) * 100) : 0;
+
+          sec.innerHTML = `
+            <div class="section-header" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:0.75rem;">
+              <div>
+                <div class="section-kicker">${phase.badge}</div>
+                <h2 style="margin-bottom:0.25rem;">${phase.title}</h2>
+                <p style="margin:0; font-size:0.9rem; color:var(--ink-muted);">${phase.subtitle}</p>
+              </div>
+              <span class="pill ${phaseDone === phaseTotal ? "pill--sage" : "pill--clay"}">${phaseDone} / ${phaseTotal} (${pctPhase}%)</span>
+            </div>
+          `;
+
+          visibleItems.forEach((item) => {
+            const isDone = !!checkedMap[item.id];
+            const row = document.createElement("label");
+            row.className = "check-item" + (isDone ? " is-done" : "");
+
+            const tagsHtml = (item.tags || [])
+              .map((t) => `<span class="tag-mini">${TAG_LABELS[t] || t}</span>`)
+              .join("");
+
+            const delBtnHtml = item.custom
+              ? `<button type="button" class="icon-btn no-print" data-del="${item.id}" style="padding:0.2rem 0.55rem; font-size:0.75rem;" title="Remove custom item">✕</button>`
+              : "";
+
+            row.innerHTML = `
+              <input type="checkbox" ${isDone ? "checked" : ""} data-id="${item.id}">
+              <div class="check-body">
+                <span class="check-title">${item.title}</span>
+                ${item.detail ? `<p class="check-detail">${item.detail}</p>` : ""}
+                <div class="check-tags">${tagsHtml}</div>
+              </div>
+              ${delBtnHtml}
+            `;
+
+            const cb = row.querySelector("input[type='checkbox']");
+            cb.addEventListener("change", () => {
+              checkedMap[item.id] = cb.checked;
+              window.BNCHub.saveChecklistState(checkedMap);
+              render();
+            });
+
+            const delBtn = row.querySelector("[data-del]");
+            if (delBtn) {
+              delBtn.addEventListener("click", (e) => {
+                e.preventDefault();
+                customItems = customItems.filter((c) => c.id !== item.id);
+                delete checkedMap[item.id];
+                saveCustom();
+                window.BNCHub.saveChecklistState(checkedMap);
+                render();
+              });
+            }
+
+            sec.appendChild(row);
+          });
+
+          root.appendChild(sec);
+        });
+
+        if (root.children.length === 0) {
+          root.innerHTML = `<div class="card" style="text-align:center; color:var(--ink-muted);">No checklist items match your current filter or search.</div>`;
+        }
+
+        const pctAll = totalAll ? Math.round((doneAll / totalAll) * 100) : 0;
+        overallTitle.textContent = `${doneAll} / ${totalAll} Completed (${pctAll}%)`;
+        overallBar.style.width = pctAll + "%";
+      }
+
+      // Wire filter controls
+      document.querySelectorAll("#status-filters .filter-chip").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#status-filters .filter-chip").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          stateFilter = btn.dataset.state;
+          render();
+        });
+      });
+
+      document.querySelectorAll("#tag-filters .filter-chip").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#tag-filters .filter-chip").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          tagFilter = btn.dataset.tag;
+          render();
+        });
+      });
+
+      searchInput.addEventListener("input", () => {
+        query = searchInput.value.trim().toLowerCase();
+        render();
+      });
+
+      // Add custom item
+      document.getElementById("custom-item-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const titleEl = document.getElementById("custom-title");
+        const phaseEl = document.getElementById("custom-phase");
+        const title = titleEl.value.trim();
+        if (!title) return;
+        customItems.push({
+          id: "custom-" + Date.now(),
+          phaseId: phaseEl.value,
+          title,
+          detail: "Personal custom item added by you.",
+          tags: ["custom"],
+          custom: true
+        });
+        saveCustom();
+        titleEl.value = "";
+        render();
+      });
+
+      // Export JSON
+      document.getElementById("export-btn").addEventListener("click", () => {
+        const payload = {
+          exportedAt: new Date().toISOString(),
+          checklist: checkedMap,
+          customItems,
+          decisions: window.BNCHub.getDecisionsState()
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "birth-and-newborn-checklist-backup.json";
+        a.click();
+        URL.revokeObjectURL(url);
+      });
+
+      // Import JSON
+      document.getElementById("import-input").addEventListener("change", (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const data = JSON.parse(reader.result);
+            if (data.checklist) {
+              checkedMap = data.checklist;
+              window.BNCHub.saveChecklistState(checkedMap);
+            }
+            if (Array.isArray(data.customItems)) {
+              customItems = data.customItems;
+              saveCustom();
+            }
+            if (data.decisions) {
+              window.BNCHub.saveDecisionsState(data.decisions);
+            }
+            render();
+            alert("Progress imported successfully!");
+          } catch {
+            alert("Invalid JSON backup file.");
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = "";
+      });
+
+      // Reset all
+      document.getElementById("reset-btn").addEventListener("click", () => {
+        if (!confirm("Uncheck all checklist items on this device?")) return;
+        checkedMap = {};
+        window.BNCHub.saveChecklistState(checkedMap);
+        render();
+      });
+
+      render();
+    });
+  </script>
+</body>
+</html>
