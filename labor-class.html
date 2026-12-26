@@ -33,6 +33,31 @@
       color: var(--clay);
       border-color: var(--clay-border);
     }
+    .time-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .yt-jump {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      text-decoration: none;
+      background: var(--rose-soft);
+      color: var(--rose);
+      border: 1px solid var(--rose-border);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .yt-jump:hover {
+      background: var(--rose);
+      color: #fff;
+      transform: translateY(-1px);
+    }
     .ice-timer-display {
       font-family: var(--font-mono);
       font-size: 2.35rem;
@@ -79,9 +104,11 @@
         Every pointer from both sessions with Pooja: <strong>Day 1 (14 Nov, 121:21, 12 intervals)</strong> on pelvis anatomy, stages, hormones, induction &amp; perineal care, and <strong>Day 2 (15 Nov, 167:47, 17 intervals)</strong> on medical pain relief, peanut-ball positioning, natural prep (dates/tea/exercises), 4 breathing methods, partner relief moves, ice-cube training, and two-phase pushing.
       </p>
       <div class="hero-meta">
-        <a class="pill pill--sage" href="https://docs.google.com/document/d/16xLaT6SbD8fjGFOXt_jYjKgMzdCr-soVgCyugvxoG4s/edit?tab=t.0#heading=h.isyew6upnsse" target="_blank" rel="noopener">Day 1 Source Doc (14 Nov) ↗</a>
-        <a class="pill pill--clay" href="https://docs.google.com/document/d/1U8Y8iQJf-Umb8f8v9Q_Am0NkiRYrsJj3aHnf6JhdcKQ/edit?tab=t.0#heading=h.uvb72cc62d0t" target="_blank" rel="noopener">Day 2 Source Doc (15 Nov) ↗</a>
-        <a class="btn btn--clay btn--sm" href="#day2-start">Jump to Day 2 (15 Nov) ↓</a>
+        <a class="btn btn--primary btn--sm" href="https://youtu.be/eVjF8W_RdVE" target="_blank" rel="noopener">▶ Day 1 Video (14 Nov) ↗</a>
+        <a class="btn btn--clay btn--sm" href="https://youtu.be/55kescoCU4s" target="_blank" rel="noopener">▶ Day 2 Video (15 Nov) ↗</a>
+        <a class="pill pill--sage" href="https://docs.google.com/document/d/16xLaT6SbD8fjGFOXt_jYjKgMzdCr-soVgCyugvxoG4s/edit?tab=t.0#heading=h.isyew6upnsse" target="_blank" rel="noopener">Day 1 Notes Doc ↗</a>
+        <a class="pill pill--clay" href="https://docs.google.com/document/d/1U8Y8iQJf-Umb8f8v9Q_Am0NkiRYrsJj3aHnf6JhdcKQ/edit?tab=t.0#heading=h.uvb72cc62d0t" target="_blank" rel="noopener">Day 2 Notes Doc ↗</a>
+        <a class="btn btn--secondary btn--sm" href="#day2-start">Jump to Day 2 ↓</a>
       </div>
       <div class="hero-stats">
         <div class="stat"><div class="stat-num">29</div><div class="stat-label">10-Minute Interval Modules</div></div>
@@ -158,9 +185,12 @@
         <div>
           <span class="pill pill--sage">Day 1 · 14 Nov · Duration 121:21</span>
           <h2 style="margin:0.45rem 0 0.2rem; font-size:1.55rem;">Physiology, Pelvis Anatomy, Stages, Hormones &amp; Induction</h2>
-          <p style="margin:0; font-size:0.88rem; color:var(--ink-muted);">Source: <code>Labor_Management_14_Nov_small.mp3</code> · 12 chronological 10-minute intervals</p>
+          <p style="margin:0; font-size:0.88rem; color:var(--ink-muted);">12 chronological 10-minute intervals · Tap any module's <strong>▶ Watch</strong> badge to jump straight to that timestamp on YouTube.</p>
         </div>
-        <a class="btn btn--secondary btn--sm" href="https://docs.google.com/document/d/16xLaT6SbD8fjGFOXt_jYjKgMzdCr-soVgCyugvxoG4s/edit?tab=t.0#heading=h.isyew6upnsse" target="_blank" rel="noopener">Day 1 Doc ↗</a>
+        <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+          <a class="btn btn--primary btn--sm" href="https://youtu.be/eVjF8W_RdVE" target="_blank" rel="noopener">▶ Watch Day 1 Video ↗</a>
+          <a class="btn btn--secondary btn--sm" href="https://docs.google.com/document/d/16xLaT6SbD8fjGFOXt_jYjKgMzdCr-soVgCyugvxoG4s/edit?tab=t.0#heading=h.isyew6upnsse" target="_blank" rel="noopener">Day 1 Doc ↗</a>
+        </div>
       </div>
 
       <!-- Day 1: 00:00 - 10:00 -->
@@ -728,9 +758,12 @@
         <div>
           <span class="pill pill--clay">Day 2 · 15 Nov · Duration 167:47</span>
           <h2 style="margin:0.45rem 0 0.2rem; font-size:1.55rem;">Pain Relief, Peanut Ball, Prep Protocols, Breathing, Partner Moves &amp; Pushing</h2>
-          <p style="margin:0; font-size:0.88rem; color:var(--ink-muted);">Source: <code>Labor_Management_15_Nov_small.mp3</code> · Instructor: Pooja · 17 chronological 10-minute intervals</p>
+          <p style="margin:0; font-size:0.88rem; color:var(--ink-muted);">Instructor: Pooja · 17 chronological 10-minute intervals · Tap any module's <strong>▶ Watch</strong> badge to jump to that timestamp.</p>
         </div>
-        <a class="btn btn--clay btn--sm" href="https://docs.google.com/document/d/1U8Y8iQJf-Umb8f8v9Q_Am0NkiRYrsJj3aHnf6JhdcKQ/edit?tab=t.0#heading=h.uvb72cc62d0t" target="_blank" rel="noopener">Day 2 Doc ↗</a>
+        <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+          <a class="btn btn--clay btn--sm" href="https://youtu.be/55kescoCU4s" target="_blank" rel="noopener">▶ Watch Day 2 Video ↗</a>
+          <a class="btn btn--secondary btn--sm" href="https://docs.google.com/document/d/1U8Y8iQJf-Umb8f8v9Q_Am0NkiRYrsJj3aHnf6JhdcKQ/edit?tab=t.0#heading=h.uvb72cc62d0t" target="_blank" rel="noopener">Day 2 Doc ↗</a>
+        </div>
       </div>
 
       <!-- Day 2: 00:00 - 10:00 -->
@@ -1299,6 +1332,34 @@
   <script src="assets/app.js?v=4"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
+      // 0. Inject clickable YouTube timestamp jump links on all 29 interval modules
+      const VIDEO_URLS = {
+        day1: "https://youtu.be/eVjF8W_RdVE",
+        day2: "https://youtu.be/55kescoCU4s"
+      };
+      document.querySelectorAll(".class-module").forEach((mod) => {
+        const badge = mod.querySelector(".time-badge");
+        const base = VIDEO_URLS[mod.dataset.day];
+        if (!badge || !base) return;
+        const m = badge.textContent.match(/(\d+):(\d+)/);
+        if (!m) return;
+        const startMins = Number(m[1]);
+        const startSecs = startMins * 60 + Number(m[2]);
+        const row = document.createElement("div");
+        row.className = "time-row";
+        badge.parentNode.insertBefore(row, badge);
+        row.appendChild(badge);
+        const link = document.createElement("a");
+        link.className = "yt-jump no-print";
+        link.href = startSecs > 0 ? `${base}?t=${startSecs}` : base;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.textContent = `▶ Watch ${m[1]}:${m[2]} ↗`;
+        link.title = `Open ${mod.dataset.day === "day1" ? "14 Nov" : "15 Nov"} recording at ${m[1]}:${m[2]}`;
+        link.addEventListener("click", (e) => e.stopPropagation());
+        row.appendChild(link);
+      });
+
       // 1. Day filter + synced sidebar TOC + keyword search across all 29 modules
       const input = document.getElementById("class-search");
       const count = document.getElementById("class-search-count");
