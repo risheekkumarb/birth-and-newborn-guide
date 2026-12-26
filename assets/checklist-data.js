@@ -28,6 +28,24 @@ window.BNC_CHECKLIST_PHASES = [
         tags: ["mom"]
       },
       {
+        id: "p1-tea-dates",
+        title: "Start Red Raspberry Leaf Tea (Wk 30) & Dates protocol (Wk 32, skip if GD)",
+        detail: "Tea: 1 cup (30w) → 2 cups (34w) → 3 cups (36–37w), no sugar. Dates (skip if Gestational Diabetes): Lion 1–2 (32w) → 3–4 (34w) → 6/day (37w), or Medjool 1 → 2 → 3/day. Never use castor oil.",
+        tags: ["mom"]
+      },
+      {
+        id: "p1-exercises",
+        title: "Follow weekly labor-prep exercise & endurance hold progression",
+        detail: "Wk 33+: squats, lunges, cat-cow, rock-backs, goddess pose (skip if previa/cervical stitch). Wk 34+: duck walks (skip if previa/severe pelvic pain). Wk 37+: curb walking, doctor-guided nipple stim & intimacy. Practice 1–1.5 min Wall-sit holds.",
+        tags: ["mom"]
+      },
+      {
+        id: "p1-ice-practice",
+        title: "Do daily 10–15 min Ice-Cube contraction practice & rehearse partner moves",
+        detail: "Hold 4 ice cubes building from 30s/1m rest up to 90s/30s rest while practicing 4-6 / horse-lip / feather breathing, soft jaw, sacral counter-pressure, double hip squeeze (after 5–6 cm), Rebozo dupatta jiggling, and peanut-ball positions.",
+        tags: ["mom", "partner"]
+      },
+      {
         id: "p1-bf-course",
         title: "Take a prenatal breastfeeding basics course together",
         detail: "Learn latch alignment (ear-shoulder-hip straight line), Cross-Cradle & Football holds, and colostrum (~5 ml stomach) basics before birth.",
@@ -165,8 +183,8 @@ window.BNC_CHECKLIST_PHASES = [
     items: [
       {
         id: "p3-labor-5",
-        title: "Pack the 5 Labor Room Essentials + Dupatta + Thick Towel",
-        detail: "1) Sipper bottle, 2) Hair clips, 3) Portable fan, 4) Lip balm, 5) Hot water bag + Dupatta (Rebozo jiggling) + Thick towel (horseshoe pushing hack).",
+        title: "Pack the 5 Labor Room Essentials + Dupatta, Thick Towel & Wooden Comb",
+        detail: "1) Sipper bottle, 2) Hair clips, 3) Portable fan, 4) Lip balm, 5) Hot water bag + Dupatta (Rebozo jiggling) + Thick towel (horseshoe pushing hack) + Wooden comb / acupressure ball (early labor).",
         tags: ["packing", "mom", "partner"]
       },
       {
@@ -233,9 +251,9 @@ window.BNC_CHECKLIST_PHASES = [
       },
       {
         id: "p4-transition",
-        title: "Partner Transition Anchor (7–10 cm): expect 'I give up' & remind '~60 min left'",
-        detail: "Stay steady, use Rebozo dupatta jiggling / counter-pressure, and remind Mom baby is about an hour away.",
-        tags: ["partner"]
+        title: "Partner Transition Anchor (7–10 cm) & Two-Phase Pushing Cues",
+        detail: "Expect 'I give up' and remind '~60 min left'; save light fingertip stroking for Transition; try backward-on-toilet 'Dilation Station'. Pushing Phase 1: J-breathing + low 'Aah/Ooh/Om' sounds. Phase 2 (Crowning): pause 1 contraction, short puffs + warm compress.",
+        tags: ["partner", "mom"]
       },
       {
         id: "p4-golden-hour",
@@ -259,8 +277,8 @@ window.BNC_CHECKLIST_PHASES = [
     items: [
       {
         id: "p5-first-poop",
-        title: "Conquer the first postpartum poop (Days 2–5) with hydration, footstool & splinting",
-        detail: "Never delay the urge; walk gently early; splint perineum with folded TP or hug pillow over C-section incision; chew gum 30–60 min 3x/day after C-section.",
+        title: "Daily sitz baths (lukewarm + Betadine) & conquer first poop (Days 2–5)",
+        detail: "Daily lukewarm + Betadine sitz baths for stitches. For first poop: high fiber, hydrate, walk gently early, footstool, splint perineum with folded TP/towel or hug pillow over C-section scar; chew gum 30–60 min 3x/day after C-section.",
         tags: ["mom"]
       },
       {

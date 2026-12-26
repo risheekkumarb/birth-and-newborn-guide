@@ -3,11 +3,52 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>1. Labor Management Class — 10-Minute Interval Pointers | Birth &amp; Newborn Hub</title>
+  <title>1. Labor Management Class (Day 1 &amp; Day 2) | Birth &amp; Newborn Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    .day-banner {
+      padding: 1.15rem 1.4rem;
+      border-radius: var(--radius-md);
+      margin: 0.5rem 0 1.65rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      border: 1px solid var(--border);
+    }
+    .day-banner--1 {
+      background: linear-gradient(135deg, var(--sage-soft), var(--surface));
+      border-color: var(--sage-border);
+    }
+    .day-banner--2 {
+      background: linear-gradient(135deg, var(--clay-soft), var(--surface));
+      border-color: var(--clay-border);
+    }
+    .time-badge--d2 {
+      background: var(--clay-soft);
+      color: var(--clay);
+      border-color: var(--clay-border);
+    }
+    .ice-timer-display {
+      font-family: var(--font-mono);
+      font-size: 2.3rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--sage);
+    }
+    .toc-subhead {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--clay);
+      margin: 0.85rem 0 0.35rem 0.55rem;
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -32,54 +73,95 @@
 
   <section class="page-hero">
     <div class="container">
-      <span class="eyebrow">Guide 01 · 14 Nov Session · Duration 121:21</span>
-      <h1>Labor Management Class — 10-Minute Interval Pointers</h1>
+      <span class="eyebrow">Guide 01 · Complete 2-Day Workshop · Instructor: Pooja</span>
+      <h1>Labor Management Class — Day 1 &amp; Day 2 Pointers</h1>
       <p class="hero-lead">
-        All 12 chronological 10-minute modules from <code>Labor_Management_14_Nov_small.mp3</code>—translated into visual anatomy diagrams, hormone balance cards, contraction wave curves, Bishop Score thresholds, and practical perineal massage steps.
+        All <strong>29 chronological 10-minute intervals</strong> across both workshop days: <strong>Day 1 (14 Nov, 121:21)</strong> on pelvis anatomy, stages, hormones, induction &amp; perineal care, plus <strong>Day 2 (15 Nov, 167:47)</strong> on epidurals, peanut-ball positioning, dates/tea/exercise prep, breathing, partner comfort techniques, ice-cube training, and two-phase pushing.
       </p>
       <div class="hero-meta">
-        <span class="pill pill--sage">12 Chronological Intervals</span>
-        <span class="pill pill--clay">Pelvis, Hormones &amp; Stages</span>
-        <a class="pill" href="https://docs.google.com/document/d/16xLaT6SbD8fjGFOXt_jYjKgMzdCr-soVgCyugvxoG4s/edit?tab=t.0#heading=h.isyew6upnsse" target="_blank" rel="noopener">Open Original Google Doc ↗</a>
+        <a class="pill pill--sage" href="https://docs.google.com/document/d/16xLaT6SbD8fjGFOXt_jYjKgMzdCr-soVgCyugvxoG4s/edit?tab=t.0#heading=h.isyew6upnsse" target="_blank" rel="noopener">Day 1 Doc (14 Nov) ↗</a>
+        <a class="pill pill--clay" href="https://docs.google.com/document/d/1U8Y8iQJf-Umb8f8v9Q_Am0NkiRYrsJj3aHnf6JhdcKQ/edit?tab=t.0#heading=h.uvb72cc62d0t" target="_blank" rel="noopener">Day 2 Doc (15 Nov) ↗</a>
+        <a class="btn btn--secondary btn--sm" href="#day2-start">Jump to Day 2 (15 Nov) ↓</a>
       </div>
     </div>
   </section>
 
   <div class="container page-shell">
-    <aside class="toc-sidebar" aria-label="10-minute intervals">
-      <div class="toc-title">12 Interval Modules</div>
+    <aside class="toc-sidebar" aria-label="Workshop intervals">
+      <div class="toc-title">29 Interval Modules</div>
+      <div class="toc-subhead" style="margin-top:0.2rem; color:var(--sage);">Day 1 · 14 Nov (12)</div>
       <ul class="toc-list">
-        <li><a href="#m01">00:00 – 10:00 · Pelvis &amp; Positions</a></li>
-        <li><a href="#m02">10:00 – 20:00 · Posture &amp; Early Signs</a></li>
-        <li><a href="#m03">20:00 – 30:00 · Mucus Plug &amp; TACO</a></li>
-        <li><a href="#m04">30:00 – 40:00 · Intake &amp; Stage 1</a></li>
-        <li><a href="#m05">40:00 – 50:00 · Waves &amp; 7 Movements</a></li>
-        <li><a href="#m06">50:00 – 60:00 · Hormones &amp; Delivery</a></li>
-        <li><a href="#m07">60:00 – 70:00 · C-Section &amp; Vacuum</a></li>
-        <li><a href="#m08">70:00 – 80:00 · Skin-to-Skin &amp; Checks</a></li>
-        <li><a href="#m09">80:00 – 90:00 · Golden Hour &amp; Bishop</a></li>
-        <li><a href="#m10">90:00 – 100:00 · Induction &amp; Tears</a></li>
-        <li><a href="#m11">100:00 – 110:00 · Perineal Massage</a></li>
-        <li><a href="#m12">110:00 – 121:21 · Mindset &amp; Birth Ball</a></li>
+        <li><a href="#m01">00–10 · Pelvis &amp; Positions</a></li>
+        <li><a href="#m02">10–20 · Posture &amp; Early Signs</a></li>
+        <li><a href="#m03">20–30 · Mucus Plug &amp; TACO</a></li>
+        <li><a href="#m04">30–40 · Intake &amp; Stage 1</a></li>
+        <li><a href="#m05">40–50 · Waves &amp; 7 Movements</a></li>
+        <li><a href="#m06">50–60 · Hormones &amp; Delivery</a></li>
+        <li><a href="#m07">60–70 · C-Section &amp; Vacuum</a></li>
+        <li><a href="#m08">70–80 · Skin-to-Skin &amp; Checks</a></li>
+        <li><a href="#m09">80–90 · Golden Hour &amp; Bishop</a></li>
+        <li><a href="#m10">90–100 · Induction &amp; Tears</a></li>
+        <li><a href="#m11">100–110 · Perineal Massage</a></li>
+        <li><a href="#m12">110–121 · Mindset &amp; Birth Ball</a></li>
+      </ul>
+
+      <div class="toc-subhead">Day 2 · 15 Nov (17)</div>
+      <ul class="toc-list">
+        <li><a href="#d2-01">00–10 · Pain Relief &amp; Cutoff</a></li>
+        <li><a href="#d2-02">10–20 · Epidural &amp; Cascade</a></li>
+        <li><a href="#d2-03">20–30 · Peanut Ball Positions</a></li>
+        <li><a href="#d2-04">30–40 · Tailbone &amp; Dates</a></li>
+        <li><a href="#d2-05">40–50 · Tea, Exercises &amp; Bag</a></li>
+        <li><a href="#d2-06">50–60 · 5-1-1 &amp; Early Relief</a></li>
+        <li><a href="#d2-07">60–70 · 4 Breathing &amp; Jaw</a></li>
+        <li><a href="#d2-08">70–80 · Partner Back Relief</a></li>
+        <li><a href="#d2-09">80–90 · Active Labor Moves</a></li>
+        <li><a href="#d2-10">90–100 · Rebozo &amp; Comb</a></li>
+        <li><a href="#d2-11">100–110 · Ice-Cube Practice</a></li>
+        <li><a href="#d2-12">110–120 · Holds &amp; Toilet Hack</a></li>
+        <li><a href="#d2-13">120–130 · Pushing Phase 1</a></li>
+        <li><a href="#d2-14">130–140 · Crowning Phase 2</a></li>
+        <li><a href="#d2-15">140–150 · Wk 34 Qs &amp; Water Birth</a></li>
+        <li><a href="#d2-16">150–160 · Sitz Bath &amp; Bleeding</a></li>
+        <li><a href="#d2-17">160–168 · Feeding, Cord &amp; Stem</a></li>
       </ul>
     </aside>
 
     <main>
-      <!-- Search / Quick Filter -->
-      <div class="filter-bar no-print" style="justify-content:space-between; margin-bottom:1.6rem;">
-        <input type="search" id="class-search" class="search-input" placeholder="Search class pointers (e.g. TACO, oxytocin, Bishop, massage)..." aria-label="Search class pointers">
-        <span id="class-search-count" style="font-size:0.84rem; color:var(--ink-soft);">Showing all 12 modules</span>
+      <!-- Day Switcher + Live Search -->
+      <div class="card no-print" style="margin-bottom:1.6rem; padding:1rem 1.2rem;">
+        <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; justify-content:space-between;">
+          <div class="filter-bar" id="day-filters" style="margin-bottom:0;">
+            <button type="button" class="filter-chip active" data-day="all">Both Days (29)</button>
+            <button type="button" class="filter-chip" data-day="day1">Day 1 · 14 Nov (12)</button>
+            <button type="button" class="filter-chip" data-day="day2">Day 2 · 15 Nov (17)</button>
+          </div>
+          <input type="search" id="class-search" class="search-input" placeholder="Search pointers (e.g. peanut ball, dates, J-breathing, TACO)..." aria-label="Search class pointers">
+        </div>
+        <div id="class-search-count" style="font-size:0.82rem; color:var(--ink-soft); margin-top:0.55rem;">Showing all 29 modules (Day 1 + Day 2)</div>
       </div>
 
-      <!-- 00:00 - 10:00 -->
-      <section class="section class-module" id="m01">
+      <!-- ================================================================
+           DAY 1 BANNER (14 NOV)
+           ================================================================ -->
+      <div class="day-banner day-banner--1" id="day1-start" data-day-group="day1">
+        <div>
+          <span class="pill pill--sage">Day 1 · 14 Nov · Duration 121:21</span>
+          <h2 style="margin:0.45rem 0 0.2rem; font-size:1.55rem;">Physiology, Pelvis Anatomy, Stages, Hormones &amp; Induction</h2>
+          <p style="margin:0; font-size:0.88rem; color:var(--ink-muted);">Source: <code>Labor_Management_14_Nov_small.mp3</code> · 12 chronological 10-minute intervals</p>
+        </div>
+        <a class="btn btn--secondary btn--sm" href="https://docs.google.com/document/d/16xLaT6SbD8fjGFOXt_jYjKgMzdCr-soVgCyugvxoG4s/edit?tab=t.0#heading=h.isyew6upnsse" target="_blank" rel="noopener">Day 1 Doc ↗</a>
+      </div>
+
+      <!-- Day 1: 00:00 - 10:00 -->
+      <section class="section class-module" id="m01" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">00:00 – 10:00</span>
+          <span class="time-badge">Day 1 · 00:00 – 10:00</span>
           <h2 style="margin-top:0.45rem;">Instructor Intro, Pelvis Anatomy &amp; Fetal Positions</h2>
         </div>
 
         <div class="callout callout--sage">
-          <div class="callout-title">Instructor Background</div>
+          <div class="callout-title">Instructor Background (Pooja)</div>
           <p style="margin:0; font-size:0.93rem;">Naturopathy physician, certified pregnancy &amp; postpartum fitness educator, lactation consultant, and certified infant massage trainer; mother of two daughters—both unmedicated births (first was induced; second was a 4-hour labor including pushing).</p>
         </div>
 
@@ -104,10 +186,8 @@
           </div>
         </div>
 
-        <!-- Visual Diagram: Pelvis Levels + OA vs OP -->
         <figure class="diagram-card">
           <svg viewBox="0 0 840 235" role="img" aria-label="Three pelvic levels and OA versus OP fetal alignment diagram">
-            <!-- Left Panel: 3 Pelvic Levels -->
             <rect x="10" y="10" width="380" height="215" rx="14" fill="var(--bg-subtle)" stroke="var(--border)"/>
             <text x="28" y="36" fill="currentColor" font-size="13.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Three Pelvic Levels</text>
 
@@ -126,11 +206,9 @@
             <text x="225" y="142" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Side-to-side shifts</text>
             <text x="214" y="198" fill="#6b7a74" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Knees in, ankles out</text>
 
-            <!-- Right Panel: OA vs OP -->
             <rect x="410" y="10" width="420" height="215" rx="14" fill="var(--bg-subtle)" stroke="var(--border)"/>
             <text x="428" y="36" fill="currentColor" font-size="13.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Occiput Anterior (OA) vs. Posterior (OP)</text>
 
-            <!-- OA Box -->
             <rect x="428" y="52" width="184" height="156" rx="10" fill="#e7f2ee" stroke="#2b6757" stroke-width="1.5"/>
             <text x="520" y="74" text-anchor="middle" fill="#1f4f42" font-size="12.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">✓ OA (Optimal)</text>
             <circle cx="520" cy="116" r="24" fill="#fff" stroke="#2b6757" stroke-width="2"/>
@@ -140,7 +218,6 @@
             <text x="520" y="177" text-anchor="middle" fill="#1f4f42" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Smoother, easier dilation</text>
             <text x="520" y="194" text-anchor="middle" fill="#2b6757" font-size="10" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">LOA/ROA = normal transition</text>
 
-            <!-- OP Box -->
             <rect x="628" y="52" width="184" height="156" rx="10" fill="#fdf0f1" stroke="#b42334" stroke-width="1.5"/>
             <text x="720" y="74" text-anchor="middle" fill="#9e1c2b" font-size="12.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">⚠ OP (Back Labor)</text>
             <circle cx="720" cy="116" r="24" fill="#fff" stroke="#b42334" stroke-width="2"/>
@@ -154,10 +231,10 @@
         </figure>
       </section>
 
-      <!-- 10:00 - 20:00 -->
-      <section class="section class-module" id="m02">
+      <!-- Day 1: 10:00 - 20:00 -->
+      <section class="section class-module" id="m02" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">10:00 – 20:00</span>
+          <span class="time-badge">Day 1 · 10:00 – 20:00</span>
           <h2 style="margin-top:0.45rem;">Optimal Posture &amp; Early Pre-Labor Signs</h2>
         </div>
 
@@ -183,10 +260,10 @@
         </div>
       </section>
 
-      <!-- 20:00 - 30:00 -->
-      <section class="section class-module" id="m03">
+      <!-- Day 1: 20:00 - 30:00 -->
+      <section class="section class-module" id="m03" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">20:00 – 30:00</span>
+          <span class="time-badge">Day 1 · 20:00 – 30:00</span>
           <h2 style="margin-top:0.45rem;">Mucus Plug, Near-Labor Signs &amp; Water Breaking (TACO)</h2>
         </div>
 
@@ -211,7 +288,6 @@
           </div>
         </div>
 
-        <!-- TACO Visual Grid -->
         <div class="card" style="border-left:4px solid var(--sky);">
           <h3 style="margin-bottom:0.75rem;">TACO Checklist When Water Breaks</h3>
           <div class="card-grid cols-4">
@@ -235,10 +311,10 @@
         </div>
       </section>
 
-      <!-- 30:00 - 40:00 -->
-      <section class="section class-module" id="m04">
+      <!-- Day 1: 30:00 - 40:00 -->
+      <section class="section class-module" id="m04" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">30:00 – 40:00</span>
+          <span class="time-badge">Day 1 · 30:00 – 40:00</span>
           <h2 style="margin-top:0.45rem;">Hospital Arrival &amp; Stage 1 of Labor</h2>
         </div>
 
@@ -277,7 +353,7 @@
               <tr>
                 <td><span class="pill pill--amber">Active Labor</span></td>
                 <td><strong>6 – 8 cm</strong></td>
-                <td>Moderate to strong (30–60 sec) every 4–5 min; typically 3–5 hours</td>
+                <td>Moderate to strong (30–60 sec) every 3–5 min; typically 3–5 hours</td>
                 <td>Transition into <em>"labor land"</em>; internalize focus and use patterned breathing.</td>
               </tr>
               <tr>
@@ -291,29 +367,23 @@
         </div>
       </section>
 
-      <!-- 40:00 - 50:00 -->
-      <section class="section class-module" id="m05">
+      <!-- Day 1: 40:00 - 50:00 -->
+      <section class="section class-module" id="m05" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">40:00 – 50:00</span>
+          <span class="time-badge">Day 1 · 40:00 – 50:00</span>
           <h2 style="margin-top:0.45rem;">Contraction Waves, 7 Cardinal Movements, Stage 3 &amp; Full Term</h2>
         </div>
 
-        <!-- Visual SVG: 60-Second Ocean Wave Contraction -->
         <figure class="diagram-card">
           <svg viewBox="0 0 820 175" role="img" aria-label="60-second ocean wave contraction curve showing 20s rise, 20s peak, and 20s descent">
-            <!-- Axes -->
             <line x1="50" y1="138" x2="780" y2="138" stroke="var(--border-strong)" stroke-width="1.5"/>
-            <!-- Zones -->
             <rect x="60" y="24" width="230" height="114" fill="#e7f2ee" opacity="0.55"/>
             <rect x="290" y="24" width="240" height="114" fill="#fcf0eb" opacity="0.75"/>
             <rect x="530" y="24" width="230" height="114" fill="#e7f2ee" opacity="0.55"/>
-            <!-- Wave path -->
             <path d="M 60 136 C 170 134, 240 42, 410 38 C 580 42, 650 134, 760 136" fill="none" stroke="#c26243" stroke-width="4" stroke-linecap="round"/>
-            <!-- Labels -->
             <text x="175" y="50" text-anchor="middle" fill="#1f4f42" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Gradual Ascent (~20s)</text>
             <text x="410" y="20" text-anchor="middle" fill="#9c4a30" font-size="12.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Peak Intensity (~20s only!)</text>
             <text x="645" y="50" text-anchor="middle" fill="#1f4f42" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Gradual Decline (~20s)</text>
-            <!-- Timestamps -->
             <text x="60" y="158" text-anchor="middle" fill="#6b7a74" font-size="11" font-family="Plus Jakarta Sans, sans-serif">0s</text>
             <text x="290" y="158" text-anchor="middle" fill="#9c4a30" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">20s</text>
             <text x="530" y="158" text-anchor="middle" fill="#9c4a30" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">40s</text>
@@ -322,7 +392,6 @@
           <figcaption><strong>Ocean Wave Mentality:</strong> A 60-second contraction is not a flat wall of pain—only ~20 seconds is peak intensity, buffered by 40 seconds of gradual rise and fall.</figcaption>
         </figure>
 
-        <!-- 7 Cardinal Movements Flow -->
         <div class="card" style="margin-bottom:1.15rem;">
           <h3>7 Cardinal Movements of Labor</h3>
           <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; margin-top:0.65rem;">
@@ -348,10 +417,10 @@
         </div>
       </section>
 
-      <!-- 50:00 - 60:00 -->
-      <section class="section class-module" id="m06">
+      <!-- Day 1: 50:00 - 60:00 -->
+      <section class="section class-module" id="m06" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">50:00 – 60:00</span>
+          <span class="time-badge">Day 1 · 50:00 – 60:00</span>
           <h2 style="margin-top:0.45rem;">Labor Hormones &amp; The 4 Delivery Types</h2>
         </div>
 
@@ -389,10 +458,10 @@
         </div>
       </section>
 
-      <!-- 60:00 - 70:00 -->
-      <section class="section class-module" id="m07">
+      <!-- Day 1: 60:00 - 70:00 -->
+      <section class="section class-module" id="m07" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">60:00 – 70:00</span>
+          <span class="time-badge">Day 1 · 60:00 – 70:00</span>
           <h2 style="margin-top:0.45rem;">C-Section Procedure (7 Layers) &amp; Vacuum Q&amp;A</h2>
         </div>
 
@@ -423,10 +492,10 @@
         </div>
       </section>
 
-      <!-- 70:00 - 80:00 -->
-      <section class="section class-module" id="m08">
+      <!-- Day 1: 70:00 - 80:00 -->
+      <section class="section class-module" id="m08" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">70:00 – 80:00</span>
+          <span class="time-badge">Day 1 · 70:00 – 80:00</span>
           <h2 style="margin-top:0.45rem;">Q&amp;A: Nuchal Cord, Pelvic Pain, Skin-to-Skin &amp; Newborn Checks</h2>
         </div>
 
@@ -450,10 +519,10 @@
         </div>
       </section>
 
-      <!-- 80:00 - 90:00 -->
-      <section class="section class-module" id="m09">
+      <!-- Day 1: 80:00 - 90:00 -->
+      <section class="section class-module" id="m09" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">80:00 – 90:00</span>
+          <span class="time-badge">Day 1 · 80:00 – 90:00</span>
           <h2 style="margin-top:0.45rem;">Golden Hour, Colostrum, Induction Criteria &amp; Bishop Score</h2>
         </div>
 
@@ -477,7 +546,6 @@
           </div>
         </div>
 
-        <!-- Visual Bishop Score Bar -->
         <div class="card" style="border-left:4px solid var(--amber);">
           <h3>Bishop Score Pre-Induction Assessment</h3>
           <p style="font-size:0.9rem; color:var(--ink-muted);">Scores 5 cervical readiness factors: <strong>position, consistency, effacement, dilation, and fetal station</strong>.</p>
@@ -494,10 +562,10 @@
         </div>
       </section>
 
-      <!-- 90:00 - 100:00 -->
-      <section class="section class-module" id="m10">
+      <!-- Day 1: 90:00 - 100:00 -->
+      <section class="section class-module" id="m10" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">90:00 – 100:00</span>
+          <span class="time-badge">Day 1 · 90:00 – 100:00</span>
           <h2 style="margin-top:0.45rem;">4 Induction Methods &amp; Episiotomy / Tear Degrees</h2>
         </div>
 
@@ -564,23 +632,19 @@
         </div>
       </section>
 
-      <!-- 100:00 - 110:00 -->
-      <section class="section class-module" id="m11">
+      <!-- Day 1: 100:00 - 110:00 -->
+      <section class="section class-module" id="m11" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">100:00 – 110:00</span>
+          <span class="time-badge">Day 1 · 100:00 – 110:00</span>
           <h2 style="margin-top:0.45rem;">Perineal Massage Technique, Episiotomy Q&amp;A &amp; Day 2 Prep</h2>
         </div>
 
-        <!-- Visual Clock-Face Perineal Massage SVG -->
         <figure class="diagram-card">
           <div class="card-grid cols-2" style="align-items:center;">
             <svg viewBox="0 0 320 260" role="img" aria-label="Perineal massage 3 to 9 o'clock inferior semi-circle diagram" style="max-width:300px; margin:0 auto;">
               <circle cx="160" cy="125" r="95" fill="var(--bg-subtle)" stroke="var(--border-strong)" stroke-width="2" stroke-dasharray="5 4"/>
-              <!-- 12 o'clock top reference -->
               <text x="160" y="22" text-anchor="middle" fill="#6b7a74" font-size="11" font-family="Plus Jakarta Sans, sans-serif">12 o'clock (Avoid / Urethra)</text>
-              <!-- 3 to 9 inferior arc -->
               <path d="M 245 125 A 85 85 0 0 1 75 125" fill="none" stroke="#2b6757" stroke-width="8" stroke-linecap="round"/>
-              <!-- Clock points 3,4,5,6,7,8,9 -->
               <circle cx="245" cy="125" r="7" fill="#c26243"/>
               <text x="268" y="129" fill="#9c4a30" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">3</text>
               <circle cx="233" cy="168" r="5" fill="#2b6757"/>
@@ -595,7 +659,6 @@
               <text x="69" y="177" fill="#1f4f42" font-size="11" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">8</text>
               <circle cx="75" cy="125" r="7" fill="#c26243"/>
               <text x="54" y="129" text-anchor="end" fill="#9c4a30" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">9</text>
-              <!-- Center text -->
               <text x="160" y="118" text-anchor="middle" fill="currentColor" font-size="12.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">U-Shape Sweep</text>
               <text x="160" y="136" text-anchor="middle" fill="#2b6757" font-size="11" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">3 ↔ 9 o'clock (5–6x)</text>
             </svg>
@@ -614,17 +677,16 @@
         <div class="card">
           <h3>Day 2 Preview &amp; Partner Homework</h3>
           <ul style="font-size:0.9rem; margin:0;">
-            <li><strong>Upcoming Modules:</strong> Medical analgesia (epidurals), non-pharmacological pain coping, physiological breathing, pushing dynamics, and comprehensive postpartum care.</li>
-            <li><strong>Partner Homework:</strong> Walk your birth partner through the three stages of labor and ensure joint attendance.</li>
-            <li><strong>Session Materials:</strong> Ice cubes, a <em>dupatta</em> (rebozo cloth), your birth partner, and a supportive chair, sofa, or bed. (Recordings distributed Monday.)</li>
+            <li><strong>Covered in Day 2 below:</strong> Medical analgesia (epidurals), non-pharmacological pain coping, physiological breathing, pushing dynamics, and comprehensive postpartum care.</li>
+            <li><strong>Partner Homework:</strong> Walk your birth partner through the three stages of labor and practice together with ice cubes, a <em>dupatta</em> (rebozo cloth), and a supportive chair/sofa/bed.</li>
           </ul>
         </div>
       </section>
 
-      <!-- 110:00 - 121:21 -->
-      <section class="section class-module" id="m12">
+      <!-- Day 1: 110:00 - 121:21 -->
+      <section class="section class-module" id="m12" data-day="day1">
         <div class="section-header">
-          <span class="time-badge">110:00 – 121:21</span>
+          <span class="time-badge">Day 1 · 110:00 – 121:21</span>
           <h2 style="margin-top:0.45rem;">Pain Mindset, Birth Ball Ergonomics &amp; Stem Cell Banking Q&amp;A</h2>
         </div>
 
@@ -633,7 +695,6 @@
             <h3>Pain Mindset</h3>
             <p style="font-size:0.9rem; margin:0; color:var(--ink-muted);">Labor progress relies on <strong>proactive coping mechanisms, breath control, somatic relaxation, and psychological preparation</strong>—not stoic endurance or raw pain tolerance.</p>
           </div>
-
           <div class="card">
             <h3>Birth Ball Sizing</h3>
             <ul style="font-size:0.88rem; margin:0;">
@@ -643,10 +704,488 @@
             </ul>
             <p style="font-size:0.84rem; color:var(--ink-muted); margin-top:0.5rem; margin-bottom:0;">Ensure <strong>hips stay level with or slightly higher than knees</strong>. Keep it inflated postpartum for rhythmic bouncing during the evening "witching hour"!</p>
           </div>
-
           <div class="card">
             <h3>Stem Cell Banking Q&amp;A</h3>
             <p style="font-size:0.9rem; margin:0; color:var(--ink-muted);">Before signing private cord blood storage contracts, critically review published medical literature on the statistical likelihood of autologous usage and documented therapeutic outcomes.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           DAY 2 BANNER (15 NOV)
+           ================================================================ -->
+      <div class="day-banner day-banner--2" id="day2-start" data-day-group="day2">
+        <div>
+          <span class="pill pill--clay">Day 2 · 15 Nov · Duration 167:47</span>
+          <h2 style="margin:0.45rem 0 0.2rem; font-size:1.55rem;">Pain Relief, Peanut Ball, Prep Protocols, Breathing, Partner Moves &amp; Pushing</h2>
+          <p style="margin:0; font-size:0.88rem; color:var(--ink-muted);">Source: <code>Labor_Management_15_Nov_small.mp3</code> · Instructor: Pooja · 17 chronological 10-minute intervals</p>
+        </div>
+        <a class="btn btn--clay btn--sm" href="https://docs.google.com/document/d/1U8Y8iQJf-Umb8f8v9Q_Am0NkiRYrsJj3aHnf6JhdcKQ/edit?tab=t.0#heading=h.uvb72cc62d0t" target="_blank" rel="noopener">Day 2 Doc ↗</a>
+      </div>
+
+      <!-- Day 2: 00:00 - 10:00 -->
+      <section class="section class-module" id="d2-01" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 00:00 – 10:00</span>
+          <h2 style="margin-top:0.45rem;">Stage 1 Recap &amp; Medical Pain Relief Basics</h2>
+        </div>
+
+        <div class="card-grid cols-2">
+          <div class="card">
+            <h3>Medical Analgesia Options</h3>
+            <ul style="font-size:0.9rem; margin:0;">
+              <li><strong>IV Opioids / Pethidine:</strong> May cause drowsiness, headache, and difficulty concentrating. Crosses the placenta.</li>
+              <li><strong>Laughing Gas (Nitrous Oxide) &amp; TENS Machine:</strong> TENS uses electrodes on the lower back. Both have <strong>limited availability in India</strong>—verify with your hospital in advance.</li>
+              <li><strong>Epidural:</strong> Local anesthesia delivered via needle/catheter placed between <strong>L3–L4</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="callout callout--rose" style="margin:0;">
+            <div class="callout-title">⛔ The 6–7 cm Cutoff Rule</div>
+            <p style="font-size:0.9rem; margin-bottom:0.5rem;"><strong>Do not take IV opioids or start an epidural after 6–7 cm dilation:</strong></p>
+            <ul style="font-size:0.88rem; margin:0;">
+              <li>Late opioids cross the placenta, making the baby drowsy and early breastfeeding harder.</li>
+              <li>Late epidurals numb pushing muscles, leading to weaker, longer pushing.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Day 2: 10:00 - 20:00 -->
+      <section class="section class-module" id="d2-02" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 10:00 – 20:00</span>
+          <h2 style="margin-top:0.45rem;">Epidural Timing, Cascade of Interventions &amp; Myths</h2>
+        </div>
+
+        <div class="card-grid cols-2" style="margin-bottom:1.15rem;">
+          <div class="card">
+            <h3>Epidural Window &amp; "Pain vs. Suffering"</h3>
+            <ul style="font-size:0.9rem; margin:0;">
+              <li><strong>Effects &amp; Requirements:</strong> Numbs abdomen down to legs (full, partial, or one-sided). Always paired with <strong>continuous fetal monitoring, strict bed rest, and a urinary catheter</strong>.</li>
+              <li><strong>Ideal Window:</strong> <strong>3–4 cm to 6 cm</strong> (textbook allows before 7 cm; instructor Pooja recommends before 6 cm).</li>
+              <li><strong>Pain vs. Suffering:</strong> Pain + steady dilation → cope naturally. Stuck without progress in high stress (e.g. stalled at 4 cm) → an epidural can <strong>lower cortisol so oxytocin rises</strong> and labor progresses.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Postpartum Back Pain Myth Debunked</h3>
+            <p style="font-size:0.92rem; color:var(--ink-muted); margin:0;">Back pain appearing <strong>4–5 months postpartum</strong> comes from <strong>breastfeeding/lifting posture or a weak core</strong>—<em>not</em> from epidural or C-section anesthesia. Normal procedure-site soreness fades within <strong>1–2 weeks</strong>.</p>
+          </div>
+        </div>
+
+        <!-- Visual SVG: Cascade of Interventions -->
+        <figure class="diagram-card">
+          <svg viewBox="0 0 840 105" role="img" aria-label="Cascade of interventions from early epidural to potential C-section">
+            <rect x="8" y="20" width="144" height="62" rx="10" fill="#fef6e6" stroke="#d98218" stroke-width="1.5"/>
+            <text x="80" y="45" text-anchor="middle" fill="#9a5607" font-size="11.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Too-Early Epidural</text>
+            <text x="80" y="63" text-anchor="middle" fill="#9a5607" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">(at 2–3 cm)</text>
+
+            <text x="164" y="55" text-anchor="middle" fill="#c26243" font-size="18" font-weight="700">→</text>
+
+            <rect x="176" y="20" width="144" height="62" rx="10" fill="#fcf0eb" stroke="#c26243" stroke-width="1.5"/>
+            <text x="248" y="45" text-anchor="middle" fill="#9c4a30" font-size="11.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Weaker</text>
+            <text x="248" y="63" text-anchor="middle" fill="#9c4a30" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Contractions</text>
+
+            <text x="332" y="55" text-anchor="middle" fill="#c26243" font-size="18" font-weight="700">→</text>
+
+            <rect x="344" y="20" width="144" height="62" rx="10" fill="#fcf0eb" stroke="#c26243" stroke-width="1.5"/>
+            <text x="416" y="45" text-anchor="middle" fill="#9c4a30" font-size="11.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Pitocin Added</text>
+            <text x="416" y="63" text-anchor="middle" fill="#9c4a30" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Stronger pressure</text>
+
+            <text x="500" y="55" text-anchor="middle" fill="#b42334" font-size="18" font-weight="700">→</text>
+
+            <rect x="512" y="20" width="144" height="62" rx="10" fill="#fdf0f1" stroke="#b42334" stroke-width="1.5"/>
+            <text x="584" y="45" text-anchor="middle" fill="#9e1c2b" font-size="11.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Potential FHR</text>
+            <text x="584" y="63" text-anchor="middle" fill="#9e1c2b" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Drop</text>
+
+            <text x="668" y="55" text-anchor="middle" fill="#b42334" font-size="18" font-weight="700">→</text>
+
+            <rect x="680" y="20" width="150" height="62" rx="10" fill="#fdf0f1" stroke="#b42334" stroke-width="2"/>
+            <text x="755" y="45" text-anchor="middle" fill="#9e1c2b" font-size="11.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Higher C-Section</text>
+            <text x="755" y="63" text-anchor="middle" fill="#9e1c2b" font-size="10.5" font-family="Plus Jakarta Sans, sans-serif">Risk</text>
+          </svg>
+          <figcaption><strong>Cascade of Interventions Risk:</strong> Why waiting until active progression (3–4 cm minimum) helps avoid stalling natural contractions.</figcaption>
+        </figure>
+      </section>
+
+      <!-- Day 2: 20:00 - 30:00 -->
+      <section class="section class-module" id="d2-03" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 20:00 – 30:00</span>
+          <h2 style="margin-top:0.45rem;">Epidural Positioning with a Peanut Ball or Pillows</h2>
+        </div>
+
+        <p style="font-size:0.93rem; color:var(--ink-muted);"><strong>Never lie flat on your back with an epidural.</strong> Lie on your left or right side using a peanut ball or stacked pillows matched to your exact stage of labor to keep the pelvis open:</p>
+
+        <div class="card-grid cols-3">
+          <div class="card" style="border-top:4px solid var(--sage);">
+            <span class="pill pill--sage" style="margin-bottom:0.5rem;">Early Labor · Inlet</span>
+            <h3>Knees Open, Ankles Touching</h3>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Place the <strong>larger lobe</strong> of the peanut ball (or <strong>2–3 folded pillows</strong>) between the knees so knees stay open/up, while ankles touch over the smaller dip. Opens the <strong>pelvic inlet</strong>.</p>
+          </div>
+          <div class="card" style="border-top:4px solid var(--amber);">
+            <span class="pill pill--amber" style="margin-bottom:0.5rem;">Active (4–5 cm) · Mid-Pelvis</span>
+            <h3>Knee &amp; Ankle Aligned</h3>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Keep top knee and ankle in a <strong>straight horizontal line</strong> using a peanut ball or <strong>3–4 stacked pillows</strong>. Shift the top hip gently forward and back (or have partner assist) to open the <strong>mid-pelvis</strong>.</p>
+          </div>
+          <div class="card" style="border-top:4px solid var(--sky);">
+            <span class="pill pill--sky" style="margin-bottom:0.5rem;">Transition &amp; Pushing · Outlet</span>
+            <h3>Knees In, Ankles Out / High</h3>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Knees rest in the <strong>narrow dip</strong> (or 2 pillows) while ankles lift high over the <strong>larger lobe</strong> (4–5 pillows, or partner lifts ankle). Avoid active movement during transition. Opens the <strong>pelvic outlet</strong>.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Day 2: 30:00 - 40:00 -->
+      <section class="section class-module" id="d2-04" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 30:00 – 40:00</span>
+          <h2 style="margin-top:0.45rem;">Tailbone Clearance, Induction &amp; Dates Protocol</h2>
+        </div>
+
+        <div class="card-grid cols-2" style="margin-bottom:1.15rem;">
+          <div class="card">
+            <h3>Tailbone Clearance &amp; Horseshoe Towel Hack</h3>
+            <p style="font-size:0.9rem; color:var(--ink-muted); margin-bottom:0.6rem;">The tailbone moves back <strong>0.5–1 cm</strong> during birth. If required to push on your back (lithotomy), roll a <strong>thick towel into a horseshoe shape</strong> under your hips/tailbone to create ~1 cm of clearance.</p>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;"><strong>Induction Reminder:</strong> Avoid routine induction after 37w unless medically indicated (water broke without labor, past due date, reduced fetal movement). If baby has passed <strong>meconium</strong>, opt for a C-section rather than induction.</p>
+          </div>
+
+          <div class="card">
+            <h3>Dates for Cervical Ripening</h3>
+            <div class="callout callout--rose" style="margin:0.35rem 0 0.7rem; padding:0.55rem 0.8rem; font-size:0.85rem;">
+              <strong>Skip dates if you have Gestational Diabetes (GD).</strong>
+            </div>
+            <div class="table-wrap" style="margin:0;">
+              <table>
+                <thead>
+                  <tr><th>Type</th><th>Week 32</th><th>Weeks 34–35</th><th>Weeks 36–37</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Regular (Lion)</strong></td><td>1–2 / day</td><td>3–4 / day (34w)</td><td>6 / day (37w)</td></tr>
+                  <tr><td><strong>Medjool</strong></td><td>1 / day</td><td>2 / day (34–35w)</td><td>3 / day (36w)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Day 2: 40:00 - 50:00 -->
+      <section class="section class-module" id="d2-05" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 40:00 – 50:00</span>
+          <h2 style="margin-top:0.45rem;">Natural Labor Prep (Tea, Foods, Exercises) &amp; 5 Bag Essentials</h2>
+        </div>
+
+        <div class="card-grid cols-2" style="margin-bottom:1.15rem;">
+          <div class="card">
+            <h3>Herbs &amp; Foods Protocol</h3>
+            <ul style="font-size:0.9rem; margin:0;">
+              <li><strong>Red Raspberry Leaf Tea (uterine toner):</strong> <strong>30 weeks:</strong> 1 cup/day → <strong>34 weeks:</strong> 2 cups/day → <strong>36–37 weeks:</strong> 3 cups/day. Boil leaves in water; no sugar (monk fruit or stevia okay).</li>
+              <li><strong>Pineapple &amp; Raw Papaya:</strong> Fast cervix ripeners; save concentrated smoothies for when an induction date is set—otherwise stick to 2–3 normal slices.</li>
+              <li><strong>⛔ Castor Oil — DO NOT USE:</strong> Causes severe diarrhea and dehydration.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Week-by-Week Labor Prep Exercises</h3>
+            <p style="font-size:0.83rem; color:var(--ink-soft); margin-bottom:0.5rem;">Always follow your doctor's individual restrictions:</p>
+            <ul style="font-size:0.89rem; margin:0;">
+              <li><strong>Start by 33 weeks:</strong> Squats, forward-leaning squats, lunges, cat-cow, rock-backs, adductor rock-backs, chair lunges, and goddess pose.</li>
+              <li><strong>34+ weeks:</strong> <strong>Duck walks</strong> (skip if low-lying placenta, placenta previa, or severe pelvic pain).</li>
+              <li><strong>37+ weeks:</strong> Curb walking, nipple stimulation (breast massage or 10–15 min pump under doctor guidance), and intimacy/sex (prostaglandins + oxytocin).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout callout--sage" style="margin:0;">
+          <div class="callout-title">Hospital Bag — 5 Labor Essentials</div>
+          <p style="margin:0; font-size:0.91rem;">1. <strong>Sipper bottle</strong> · 2. <strong>Hair clips</strong> · 3. <strong>Portable fan</strong> · 4. <strong>Lip balm</strong> · 5. <strong>Hot water bag</strong> (plus a dupatta &amp; thick towel).</p>
+        </div>
+      </section>
+
+      <!-- Day 2: 50:00 - 60:00 -->
+      <section class="section class-module" id="d2-06" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 50:00 – 60:00</span>
+          <h2 style="margin-top:0.45rem;">When to Go (5-1-1 &amp; Traffic) &amp; Early Comfort Measures</h2>
+        </div>
+
+        <div class="card-grid cols-3">
+          <div class="card">
+            <h4>The 5-1-1 Rule + Traffic</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Go when contractions are <strong>5 min apart, 1 min long, for 1 hour</strong>. For heavy city traffic (e.g., Bangalore), leave earlier—around <strong>40–50 sec contractions</strong> or when unable to talk through them.</p>
+          </div>
+          <div class="card">
+            <h4>Silent Partner Tracking</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Partner tracks contractions with an app (e.g., <strong>9M / Contraction Timer</strong>) by watching body language rather than repeatedly asking questions.</p>
+          </div>
+          <div class="card">
+            <h4>Early Contraction Relief</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Place a <strong>hot water bag on the lower back</strong> while walking; lean forward and sway your hips gently through each wave.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Day 2: 60:00 - 70:00 -->
+      <section class="section class-module" id="d2-07" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 60:00 – 70:00</span>
+          <h2 style="margin-top:0.45rem;">4 Labor Breathing Techniques &amp; The Jaw–Pelvic Floor Link</h2>
+        </div>
+
+        <div class="card-grid cols-2" style="margin-bottom:1rem;">
+          <div class="card" style="border-left:4px solid var(--sage);">
+            <h4>1. 4-6 Breathing</h4>
+            <p style="font-size:0.89rem; color:var(--ink-muted); margin:0;">Inhale slowly for <strong>4 counts through the nose</strong>, exhale smoothly for <strong>6 counts through the mouth</strong>.</p>
+          </div>
+          <div class="card" style="border-left:4px solid var(--clay);">
+            <h4>2. Horse-Lip Breathing</h4>
+            <p style="font-size:0.89rem; color:var(--ink-muted); margin:0;">Vibrate lips softly (like a horse flutter) on the exhale, keeping the <strong>exhale longer than the inhale</strong>—instantly relaxes jaw &amp; pelvic floor.</p>
+          </div>
+          <div class="card" style="border-left:4px solid var(--sky);">
+            <h4>3. Feather Breathing</h4>
+            <p style="font-size:0.89rem; color:var(--ink-muted); margin:0;">Take one long inhale, followed by <strong>soft, short puffs out</strong> (as if floating a feather).</p>
+          </div>
+          <div class="card" style="border-left:4px solid var(--plum);">
+            <h4>4. Cleansing Breath (After Every Contraction)</h4>
+            <p style="font-size:0.89rem; color:var(--ink-muted); margin:0;">Deep inhale followed by a long sighing exhale—consciously releasing tension in the <strong>forehead, jaw, shoulders, belly, and pelvic floor</strong>.</p>
+          </div>
+        </div>
+
+        <div class="callout callout--amber" style="margin:0;">
+          <div class="callout-title">Key Rule: Soft Jaw = Open Pelvic Floor</div>
+          <p style="margin:0; font-size:0.9rem;">Clenching the jaw, furrowing the brow, or hunching the shoulders reflexively tightens the pelvic floor. Keeping your face, lips, and shoulders soft helps the cervix open.</p>
+        </div>
+      </section>
+
+      <!-- Day 2: 70:00 - 100:00 (Partner Hands-On Relief, Active Positions, Rebozo & Tools) -->
+      <section class="section class-module" id="d2-08" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 70:00 – 80:00</span>
+          <h2 style="margin-top:0.45rem;">Partner Hands-On Back Relief</h2>
+        </div>
+        <div class="card-grid cols-2">
+          <div class="card">
+            <h3>Sacral Counter-Pressure</h3>
+            <p style="font-size:0.9rem; color:var(--ink-muted); margin:0;">Partner places the heel of the palm firmly on the flat sacrum (lower triangle above tailbone) and pushes <strong>upward toward the neck and inward</strong> throughout each contraction.</p>
+          </div>
+          <div class="card">
+            <h3>Lower Back Circular Massage</h3>
+            <p style="font-size:0.9rem; color:var(--ink-muted); margin:0;">Partner applies steady, firm circular pressure across the lower back using hands, fists, or elbows to relieve intense back labor.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section class-module" id="d2-09" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 80:00 – 90:00</span>
+          <h2 style="margin-top:0.45rem;">Active Labor Comfort Positions</h2>
+        </div>
+        <div class="card-grid cols-3">
+          <div class="card">
+            <span class="pill pill--clay" style="margin-bottom:0.45rem;">After 5–6 cm</span>
+            <h4>Double Hip Squeeze</h4>
+            <p style="font-size:0.87rem; color:var(--ink-muted); margin:0;">Partner drops into a half-kneeling stance behind Mom and squeezes <strong>both hip bones firmly inward</strong> during contractions—opens the lower pelvis and eases pressure.</p>
+          </div>
+          <div class="card">
+            <h4>Supported Malasana (Deep Squat)</h4>
+            <p style="font-size:0.87rem; color:var(--ink-muted); margin:0;">Mother keeps feet flat with weight supported on partner's knees; partner gently sways her legs and massages her shoulders.</p>
+          </div>
+          <div class="card">
+            <h4>Standing Lean &amp; Asymmetrical Lunge</h4>
+            <p style="font-size:0.87rem; color:var(--ink-muted); margin:0;">Lean forward against wall, bed, or partner and sway hips; elevate one foot on a stool for an <strong>asymmetrical lunge</strong> to help baby rotate &amp; descend.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section class-module" id="d2-10" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 90:00 – 100:00</span>
+          <h2 style="margin-top:0.45rem;">Rebozo, Light Touch &amp; Acupressure Tools</h2>
+        </div>
+        <div class="card-grid cols-3">
+          <div class="card">
+            <h4>Dupatta / Rebozo Jiggling</h4>
+            <p style="font-size:0.87rem; color:var(--ink-muted); margin:0;">Wrap a dupatta snugly around the glutes/hips and pull briskly in alternating left-right motions to release deep pelvic muscle tension.</p>
+          </div>
+          <div class="card">
+            <span class="pill pill--plum" style="margin-bottom:0.4rem;">Save for Transition</span>
+            <h4>Light Fingertip Stroking</h4>
+            <p style="font-size:0.87rem; color:var(--ink-muted); margin:0;">Ultra-gentle fingertip stroking in the direction of hair growth—reserve specifically for the intense <strong>Transition phase</strong>.</p>
+          </div>
+          <div class="card">
+            <span class="pill pill--sage" style="margin-bottom:0.4rem;">Early Labor</span>
+            <h4>Wooden Comb / Acupressure Ball</h4>
+            <p style="font-size:0.87rem; color:var(--ink-muted); margin:0;">Hold and squeeze a wooden comb (teeth across palm crease) or acupressure ball during early contractions to gate-control pain signals.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Day 2: 100:00 - 110:00 + Interactive Ice-Cube Practice Timer -->
+      <section class="section class-module" id="d2-11" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 100:00 – 110:00</span>
+          <h2 style="margin-top:0.45rem;">Daily Endurance Homework (Ice-Cube Contraction Practice)</h2>
+        </div>
+
+        <div class="card-grid cols-2">
+          <div class="card">
+            <h3>How to Practice (10–15 min / day)</h3>
+            <ul style="font-size:0.9rem; margin:0;">
+              <li>Hold <strong>4 ice cubes in one fist</strong> to simulate contraction intensity and train calm pain-coping reflexes.</li>
+              <li><strong>Progression:</strong> Build gradually from <strong>30 sec hold / 1 min rest</strong> → <strong>60 sec hold / 1 min rest</strong> → up to <strong>90 sec hold / 30 sec rest</strong> (Transition simulation).</li>
+              <li><strong>Layer Everything Together:</strong> Practice 4-6 or horse-lip breathing, hip swaying, soft jaw, and timed partner affirmations during every hold.</li>
+            </ul>
+          </div>
+
+          <div class="card no-print" style="background:linear-gradient(135deg, var(--sage-soft), var(--surface)); border-color:var(--sage-border);">
+            <div class="section-kicker" style="color:var(--sage);">Interactive Practice Tool</div>
+            <h3 style="margin-bottom:0.5rem;">Ice-Cube Contraction Timer</h3>
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.75rem;">
+              <button type="button" class="filter-chip active" data-ice-preset="30,60">Beginner (30s / 60s)</button>
+              <button type="button" class="filter-chip" data-ice-preset="60,60">Active (60s / 60s)</button>
+              <button type="button" class="filter-chip" data-ice-preset="90,30">Transition (90s / 30s)</button>
+            </div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:0.75rem;">
+              <div>
+                <div id="ice-phase-label" style="font-size:0.82rem; font-weight:700; text-transform:uppercase; color:var(--clay);">Ready to Hold</div>
+                <div id="ice-timer-display" class="ice-timer-display">00:30</div>
+              </div>
+              <div style="display:flex; gap:0.45rem;">
+                <button type="button" class="btn btn--primary btn--sm" id="ice-start-btn">▶ Start</button>
+                <button type="button" class="btn btn--secondary btn--sm" id="ice-reset-btn">↺ Reset</button>
+              </div>
+            </div>
+            <p id="ice-cue" style="font-size:0.84rem; color:var(--ink-muted); margin:0;">Cue: Drop shoulders, unclench jaw, inhale 4 → exhale 6 or horse-lip breathe.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Day 2: 110:00 - 120:00 -->
+      <section class="section class-module" id="d2-12" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 110:00 – 120:00</span>
+          <h2 style="margin-top:0.45rem;">Lower-Body Strength Holds &amp; The "Dilation Station" Hack</h2>
+        </div>
+        <div class="card-grid cols-2">
+          <div class="card">
+            <h3>Lower-Body Endurance Holds</h3>
+            <p style="font-size:0.9rem; color:var(--ink-muted); margin:0;">Practice <strong>1–1.5 minute Wall-sit (Utkatasana)</strong> or <strong>Goddess pose</strong> holds to build stamina for active labor. <em>Skip Goddess pose if you have a low-lying placenta, placenta previa, or cervical stitch.</em></p>
+          </div>
+          <div class="card" style="border-left:4px solid var(--sage);">
+            <h3>"Dilation Station" Toilet Hack</h3>
+            <p style="font-size:0.9rem; color:var(--ink-muted); margin:0;">Sitting <strong>backward on a closed toilet seat facing the flush tank</strong> (resting arms/head on a pillow over the tank) naturally signals the pelvic floor to relax and encourages dilation!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Day 2: 120:00 - 140:00 (Two-Phase Pushing) -->
+      <section class="section class-module" id="d2-13" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 120:00 – 130:00</span>
+          <h2 style="margin-top:0.45rem;">Pushing Phase 1 (Pre-Crowning): J-Breathing &amp; Low Vocalizing</h2>
+        </div>
+        <div class="card" style="border-left:4px solid var(--sage);">
+          <p style="font-size:0.92rem; color:var(--ink-muted);">After reaching 10 cm dilation, pushing happens in <strong>two distinct phases</strong>:</p>
+          <ul style="font-size:0.91rem; margin:0;">
+            <li><strong>Phase 1 — Before Crowning (J-Breathing):</strong> Bear down smoothly following a downward-and-outward "J" curve <strong>during contractions only</strong>, keeping your face and jaw relaxed.</li>
+            <li><strong>Vocalizing Rule:</strong> Avoid high-pitched screaming (tenses the pelvic floor); use <strong>low, open-throat sounds</strong> like <strong>"Aah," "Ooh," or "Om."</strong></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section class-module" id="d2-14" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 130:00 – 140:00</span>
+          <h2 style="margin-top:0.45rem;">Pushing Phase 2 (Crowning / "Ring of Fire") &amp; Perineal Protection</h2>
+        </div>
+        <div class="card-grid cols-3">
+          <div class="card" style="border-top:3px solid var(--clay);">
+            <h4>Slow Down at Crowning</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">When you feel the "Ring of Fire," <strong>stop forceful pushing</strong>, let <strong>1 contraction pass</strong>, then gently breathe baby out with <strong>short exhaling puffs over 2–3 contractions</strong>.</p>
+          </div>
+          <div class="card" style="border-top:3px solid var(--sage);">
+            <h4>Warm Perineal Compress</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Request a <strong>warm compress on the perineum</strong> during crowning to soften tissue and reduce tearing.</p>
+          </div>
+          <div class="card" style="border-top:3px solid var(--sky);">
+            <h4>Lithotomy Adjustment</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Even if required to push on your back, keep <strong>knees in and ankles out</strong> (+ horseshoe towel under hips) to maximize pelvic outlet space.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Day 2: 140:00 - 150:00 -->
+      <section class="section class-module" id="d2-15" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 140:00 – 150:00</span>
+          <h2 style="margin-top:0.45rem;">Week 34 Birth Plan Questions &amp; Water Birth Centers in India</h2>
+        </div>
+        <div class="card-grid cols-2">
+          <div class="card">
+            <h3>Key Questions for Your OB (~Week 34)</h3>
+            <ul style="font-size:0.9rem; margin:0;">
+              <li>Continuous vs. intermittent fetal monitoring?</li>
+              <li>Will you avoid a routine episiotomy unless medically necessary?</li>
+              <li>Do you support non-lithotomy pushing positions?</li>
+              <li>Can staff avoid unsolicited epidural offers?</li>
+              <li>Can internal/vaginal exams be done <strong>between contractions</strong> rather than during them?</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Water Birth Facilities in India</h3>
+            <ul style="font-size:0.9rem; margin:0;">
+              <li><strong>Sanctum</strong> (Hyderabad)</li>
+              <li><strong>Aastrika</strong> (Bangalore)</li>
+              <li><strong>Birth Village</strong> (Kerala)</li>
+              <li>Some corporate hospital chains (<strong>Motherhood, Aster</strong>) are also beginning to introduce water birth options.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Day 2: 150:00 - 160:00 -->
+      <section class="section class-module" id="d2-16" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 150:00 – 160:00</span>
+          <h2 style="margin-top:0.45rem;">Postpartum Stitches, Bowel Comfort &amp; Bleeding Red Flags</h2>
+        </div>
+        <div class="card-grid cols-3">
+          <div class="card">
+            <h4>Perineal &amp; Scar Care</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Take daily <strong>sitz baths (lukewarm water + Betadine)</strong> to soothe and heal stitches cleanly.</p>
+          </div>
+          <div class="card">
+            <h4>Bowel Comfort &amp; Splinting</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">High-fiber diet + strong hydration to prevent constipation/hemorrhoids. Support perineal stitches upward with folded paper/towel (or brace C-section scar) during bowel movements.</p>
+          </div>
+          <div class="card" style="border-top:3px solid var(--rose);">
+            <h4>Bleeding Red Flags</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Normal for up to ~1 month (heaviest Days 1–4). Contact your doctor immediately if passing <strong>large clots</strong> or soaking an <strong>XL pad / period panty within 1 hour</strong>.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Day 2: 160:00 - 167:47 -->
+      <section class="section class-module" id="d2-17" data-day="day2">
+        <div class="section-header">
+          <span class="time-badge time-badge--d2">Day 2 · 160:00 – 167:47</span>
+          <h2 style="margin-top:0.45rem;">Golden Hour Feeding, Delayed Cord Clamping &amp; Stem Cell Risks</h2>
+        </div>
+        <div class="card-grid cols-3">
+          <div class="card">
+            <h4>Golden Hour Breastfeeding</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Latch during the first hour. If supplementing, use <strong>expressed breast milk first</strong>, then formula via a <strong>paladai or spoon/katori</strong>—avoid bottles early to prevent nipple confusion.</p>
+          </div>
+          <div class="card">
+            <h4>Delayed Cord Clamping</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Waiting <strong>2–3 minutes (180 seconds)</strong> is standard for both vaginal and C-section births—you can also ask to wait until the <strong>cord turns white</strong>.</p>
+          </div>
+          <div class="card">
+            <h4>Stem Cell Banking Caveats</h4>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0;">Limited clinical usage: <strong>cannot treat the same child's genetic disorders</strong>, plus contamination, weight-limit, and bank-longevity risks. Consider <strong>public cord blood banks</strong> as an alternative.</p>
           </div>
         </div>
 
@@ -660,7 +1199,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Guide 01</strong> · Labor Management Class (10-Minute Interval Pointers, 14 Nov)</div>
+      <div><strong>Guide 01</strong> · Labor Management Class (Day 1: 14 Nov + Day 2: 15 Nov · Instructor: Pooja)</div>
       <div style="display:flex; gap:1rem;">
         <a href="index.html">Overview</a>
         <a href="couple-decisions.html">Couple Decisions</a>
@@ -673,23 +1212,129 @@
   <script src="assets/app.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
+      // 1. Day filter + keyword search across all 29 modules
       const input = document.getElementById("class-search");
       const count = document.getElementById("class-search-count");
       const modules = Array.from(document.querySelectorAll(".class-module"));
-      if (!input) return;
+      const dayBtns = Array.from(document.querySelectorAll("#day-filters .filter-chip"));
+      const dayBanners = Array.from(document.querySelectorAll("[data-day-group]"));
+      let activeDay = "all";
 
-      input.addEventListener("input", () => {
-        const q = input.value.trim().toLowerCase();
+      function applyFilter() {
+        const q = (input ? input.value : "").trim().toLowerCase();
         let shown = 0;
         modules.forEach((mod) => {
-          const match = !q || mod.textContent.toLowerCase().includes(q);
-          mod.style.display = match ? "" : "none";
-          if (match) shown++;
+          const dayOk = activeDay === "all" || mod.dataset.day === activeDay;
+          const textOk = !q || mod.textContent.toLowerCase().includes(q);
+          const visible = dayOk && textOk;
+          mod.style.display = visible ? "" : "none";
+          if (visible) shown++;
         });
-        count.textContent = q
-          ? `Showing ${shown} of ${modules.length} modules matching "${input.value.trim()}"`
-          : `Showing all ${modules.length} modules`;
+        dayBanners.forEach((b) => {
+          const grp = b.dataset.dayGroup;
+          b.style.display = activeDay === "all" || activeDay === grp ? "" : "none";
+        });
+        if (count) {
+          count.textContent = q
+            ? `Showing ${shown} of ${modules.length} modules matching "${input.value.trim()}"`
+            : `Showing ${shown} modules (${activeDay === "all" ? "Day 1 + Day 2" : activeDay === "day1" ? "Day 1 · 14 Nov" : "Day 2 · 15 Nov"})`;
+        }
+      }
+
+      dayBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          dayBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeDay = btn.dataset.day;
+          applyFilter();
+        });
       });
+      if (input) input.addEventListener("input", applyFilter);
+
+      // 2. Interactive Ice-Cube Contraction Practice Timer
+      let holdSec = 30;
+      let restSec = 60;
+      let remaining = holdSec;
+      let isHolding = true;
+      let running = false;
+      let timerId = null;
+
+      const display = document.getElementById("ice-timer-display");
+      const phaseLbl = document.getElementById("ice-phase-label");
+      const cue = document.getElementById("ice-cue");
+      const startBtn = document.getElementById("ice-start-btn");
+      const resetBtn = document.getElementById("ice-reset-btn");
+      const presetBtns = document.querySelectorAll("[data-ice-preset]");
+
+      function fmt(sec) {
+        const m = String(Math.floor(sec / 60)).padStart(2, "0");
+        const s = String(sec % 60).padStart(2, "0");
+        return `${m}:${s}`;
+      }
+
+      function paintTimer() {
+        display.textContent = fmt(remaining);
+        if (!running) {
+          phaseLbl.textContent = isHolding ? "Ready to Hold (4 Ice Cubes)" : "Paused — Rest";
+        } else {
+          phaseLbl.textContent = isHolding ? "🧊 HOLD ICE CUBES — Ride the Wave" : "😮‍💨 REST — Cleansing Breath";
+        }
+        cue.textContent = isHolding
+          ? "Cue: Soften forehead, jaw & shoulders. Inhale 4 → Exhale 6 or Horse-Lip breathe + sway hips."
+          : "Cue: Take one deep Cleansing Breath sigh, release tension head-to-toe, and sip water.";
+      }
+
+      presetBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          presetBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const [h, r] = btn.dataset.icePreset.split(",").map(Number);
+          holdSec = h;
+          restSec = r;
+          clearInterval(timerId);
+          running = false;
+          isHolding = true;
+          remaining = holdSec;
+          startBtn.textContent = "▶ Start";
+          paintTimer();
+        });
+      });
+
+      if (startBtn) {
+        startBtn.addEventListener("click", () => {
+          if (running) {
+            clearInterval(timerId);
+            running = false;
+            startBtn.textContent = "▶ Resume";
+            paintTimer();
+            return;
+          }
+          running = true;
+          startBtn.textContent = "⏸ Pause";
+          paintTimer();
+          timerId = setInterval(() => {
+            remaining--;
+            if (remaining < 0) {
+              isHolding = !isHolding;
+              remaining = isHolding ? holdSec : restSec;
+            }
+            paintTimer();
+          }, 1000);
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          clearInterval(timerId);
+          running = false;
+          isHolding = true;
+          remaining = holdSec;
+          startBtn.textContent = "▶ Start";
+          paintTimer();
+        });
+      }
+
+      paintTimer();
     });
   </script>
 </body>
