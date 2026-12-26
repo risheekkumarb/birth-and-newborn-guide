@@ -39,8 +39,15 @@
       </p>
       <div class="hero-meta">
         <span class="pill pill--clay" id="aligned-summary">0 / 12 Decisions Aligned</span>
+        <span class="pill pill--amber" id="ask-ob-summary">0 to Ask OB/GYN</span>
         <a class="pill" href="https://docs.google.com/document/d/1fAUVRySTUud9xkx1k8XBAOSWd__eJBWWwifeDvO8piM/edit?tab=t.0#heading=h.yyhdjbg9au8e" target="_blank" rel="noopener">Open Original Google Doc ↗</a>
         <button type="button" class="icon-btn no-print" onclick="window.print()">🖨️ Print Birth Plan</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat stat--clay"><div class="stat-num">12</div><div class="stat-label">Couple Decision Points</div></div>
+        <div class="stat"><div class="stat-num">3 Zones</div><div class="stat-label">Hospital Timing Triage</div></div>
+        <div class="stat stat--sky"><div class="stat-num">Wk 34</div><div class="stat-label">Target OB/GYN Review</div></div>
+        <div class="stat stat--plum"><div class="stat-num">Local</div><div class="stat-label">Notes Auto-Saved</div></div>
       </div>
     </div>
   </section>
@@ -68,7 +75,14 @@
         <div class="section-header">
           <div class="section-kicker">Part 1 · Interactive Alignment Workbook</div>
           <h2>Decision Points to Align on as a Couple</h2>
-          <p style="color:var(--ink-muted);">Discuss each topic together before week 34 so your birth partner can advocate calmly in the labor room without having to make first-time decisions under stress.</p>
+          <p style="color:var(--ink-muted);">Discuss each topic together before week 34 so your birth partner can advocate calmly in the labor room without making first-time decisions under stress.</p>
+        </div>
+
+        <div class="filter-bar no-print" id="decision-filters" style="margin-bottom:1.35rem;">
+          <button type="button" class="filter-chip active" data-dfilter="all">All 12 Decisions</button>
+          <button type="button" class="filter-chip" data-dfilter="aligned">✓ Aligned</button>
+          <button type="button" class="filter-chip" data-dfilter="ask-ob">? Ask OB/GYN</button>
+          <button type="button" class="filter-chip" data-dfilter="pending">Pending</button>
         </div>
 
         <!-- 1. Pain & Induction -->
@@ -423,16 +437,29 @@
   <script src="assets/app.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
-      // 1. Decision Alignment Interactive Bars
+      // 1. Decision Alignment Interactive Bars + Filter
       const state = window.BNCHub.getDecisionsState();
-      const cards = document.querySelectorAll("[data-decision-id]");
+      const cards = Array.from(document.querySelectorAll("[data-decision-id]"));
+      let activeDFilter = "all";
+
+      function applyDecisionFilter() {
+        cards.forEach((card) => {
+          const st = card.dataset.status || "pending";
+          card.style.display = activeDFilter === "all" || st === activeDFilter ? "" : "none";
+        });
+      }
 
       function updateSummary() {
-        const aligned = Object.values(state).filter((x) => x && x.status === "aligned").length;
+        const aligned = cards.filter((c) => c.dataset.status === "aligned").length;
+        const askOb = cards.filter((c) => c.dataset.status === "ask-ob").length;
         const el = document.getElementById("aligned-summary");
         if (el) {
           el.textContent = `${aligned} / ${cards.length} Decisions Aligned`;
           el.className = aligned === cards.length ? "pill pill--sage" : "pill pill--clay";
+        }
+        const obEl = document.getElementById("ask-ob-summary");
+        if (obEl) {
+          obEl.textContent = `${askOb} to Ask OB/GYN`;
         }
       }
 
@@ -440,19 +467,21 @@
         const id = card.getAttribute("data-decision-id");
         const bar = card.querySelector(".decision-bar");
         const entry = state[id] || { status: "pending", note: "" };
+        card.dataset.status = entry.status;
 
         bar.innerHTML = `
           <span style="font-size:0.76rem; font-weight:700; color:var(--ink-soft); margin-right:0.2rem;">Couple status:</span>
           <button type="button" class="status-btn" data-status="aligned">✓ Aligned</button>
           <button type="button" class="status-btn" data-status="ask-ob">? Ask OB/GYN</button>
           <button type="button" class="status-btn" data-status="pending">Pending</button>
-          <input type="text" class="decision-note" placeholder="Our preference / OB's answer..." value="${(entry.note || "").replace(/"/g, "&quot;")}" aria-label="Decision note">
+          <input type="text" class="decision-note" placeholder="Our preference / OB's answer..." value="${window.BNCHub.escapeHtml(entry.note || "")}" aria-label="Decision note">
         `;
 
         const btns = bar.querySelectorAll(".status-btn");
         const input = bar.querySelector(".decision-note");
 
         function renderBtns() {
+          card.dataset.status = entry.status;
           btns.forEach((b) => b.classList.toggle("active", b.dataset.status === entry.status));
         }
         renderBtns();
@@ -464,6 +493,7 @@
             window.BNCHub.saveDecisionsState(state);
             renderBtns();
             updateSummary();
+            applyDecisionFilter();
           });
         });
 
@@ -473,6 +503,16 @@
           window.BNCHub.saveDecisionsState(state);
         });
       });
+
+      document.querySelectorAll("#decision-filters .filter-chip").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#decision-filters .filter-chip").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeDFilter = btn.dataset.dfilter;
+          applyDecisionFilter();
+        });
+      });
+
       updateSummary();
 
       // 2. Quick Triage Helper

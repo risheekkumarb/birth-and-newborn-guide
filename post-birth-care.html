@@ -48,6 +48,12 @@
         <span class="pill pill--clay">27 Curated Videos</span>
         <a class="pill" href="https://share.gemini.google/mY6FnUUEVYDa" target="_blank" rel="noopener">Open Gemini Source ↗</a>
       </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">28 Days</div><div class="stat-label">Interactive Recovery Timeline</div></div>
+        <div class="stat stat--sky"><div class="stat-num">13</div><div class="stat-label">Holding, Burping &amp; Nursing Holds</div></div>
+        <div class="stat stat--clay"><div class="stat-num">22</div><div class="stat-label">Timed Products &amp; Skip Lists</div></div>
+        <div class="stat stat--plum"><div class="stat-num">27</div><div class="stat-label">Curated Nurse Video Guides</div></div>
+      </div>
     </div>
   </section>
 
@@ -356,6 +362,14 @@
           </ol>
         </div>
 
+        <div class="filter-bar no-print" id="posture-filters">
+          <button type="button" class="filter-chip active" data-pgroup="all">All 13 Postures</button>
+          <button type="button" class="filter-chip" data-pgroup="carry">Everyday Carrying (4)</button>
+          <button type="button" class="filter-chip" data-pgroup="burp">Burping Holds (4)</button>
+          <button type="button" class="filter-chip" data-pgroup="nurse">Breastfeeding Holds (5)</button>
+        </div>
+
+        <div data-pgroup-wrap="carry">
         <h3 style="margin-bottom:0.65rem;">4 Everyday Carrying &amp; Bonding Holds</h3>
         <div class="card-grid cols-2" style="margin-bottom:1.35rem;">
           <div class="card posture-card">
@@ -375,7 +389,9 @@
             <p style="font-size:0.89rem; color:var(--ink-muted); margin:0;">Hold baby upright high against chest/shoulder with gentle bum pats, swaying, and shushing. Awake soothing only—always lay flat on back to sleep.</p>
           </div>
         </div>
+        </div>
 
+        <div data-pgroup-wrap="burp">
         <h3 style="margin-bottom:0.65rem;">4 Newborn Burping Holds</h3>
         <div class="card-grid cols-4" style="margin-bottom:1.35rem;">
           <div class="card">
@@ -395,7 +411,9 @@
             <p style="font-size:0.85rem; color:var(--ink-muted); margin:0;">Face-down along forearm with face outward; gentle tummy pressure + back pats release stubborn gas.</p>
           </div>
         </div>
+        </div>
 
+        <div data-pgroup-wrap="nurse">
         <h3 style="margin-bottom:0.4rem;">5 Breastfeeding Holds</h3>
         <p style="font-size:0.89rem; color:var(--ink-muted); margin-bottom:0.75rem;"><strong>Alignment Rule:</strong> Keep baby's <strong>ear, shoulder, hip, and legs in a straight line</strong> facing you so their head isn't turned sideways.</p>
         <div class="card-grid cols-3">
@@ -422,6 +440,7 @@
             <h4>Side-Lying (Advanced)</h4>
             <p style="font-size:0.86rem; color:var(--ink-muted); margin:0;">Both on sides facing each other—very restful once established; keep partner nearby so you don't fall asleep with baby.</p>
           </div>
+        </div>
         </div>
       </section>
 
@@ -734,6 +753,19 @@
           const cat = btn.dataset.vcat;
           vCards.forEach((card) => {
             card.style.display = cat === "all" || card.dataset.vcat === cat ? "" : "none";
+          });
+        });
+      });
+      // 4. Posture Gallery Filter
+      const posBtns = document.querySelectorAll("#posture-filters .filter-chip");
+      const posWraps = document.querySelectorAll("[data-pgroup-wrap]");
+      posBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          posBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const g = btn.dataset.pgroup;
+          posWraps.forEach((w) => {
+            w.style.display = g === "all" || w.dataset.pgroupWrap === g ? "" : "none";
           });
         });
       });

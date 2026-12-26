@@ -25,17 +25,28 @@
       </ul>
       <div class="nav-actions">
         <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false">🌙 2 a.m. Night</button>
-        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false">☰ Menu</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Toggle menu">☰ Menu</button>
       </div>
     </div>
   </header>
+
+  <!-- Floating Compact Progress Bar (appears once scrolled past top ring) -->
+  <div class="sticky-progress no-print" id="sticky-progress" aria-live="polite">
+    <div class="sticky-inner">
+      <strong id="sticky-text">0 / 53 completed</strong>
+      <div class="progress-track">
+        <div class="progress-fill" id="sticky-bar" style="width:0%;"></div>
+      </div>
+      <span id="sticky-pct" style="font-weight:700; color:var(--sage);">0%</span>
+    </div>
+  </div>
 
   <section class="page-hero">
     <div class="container">
       <span class="eyebrow">Unified Action Plan · Auto-Saved Locally</span>
       <h1>Final Birth, Hospital &amp; Newborn Master Checklist</h1>
       <p class="hero-lead">
-        Every couple decision, home-staging task, hospital bag item, labor protocol, and first-28-days care rule from all three guides—organized chronologically with persistent progress tracking, custom items, and print/PDF export.
+        Every couple decision, home-staging task, hospital bag item, labor protocol, and first-28-days care rule from all four source documents—organized into five clear chronological phases with live progress tracking.
       </p>
       <div class="hero-meta no-print">
         <button type="button" class="btn btn--primary btn--sm" onclick="window.print()">🖨️ Print / Save PDF</button>
@@ -50,47 +61,79 @@
   </section>
 
   <main class="container page-shell--wide">
-    <!-- Overall Progress Card -->
-    <section class="section" style="margin-bottom:1.75rem;">
-      <div class="card" style="background:linear-gradient(135deg, var(--surface) 0%, var(--sage-soft) 100%); border-color:var(--sage-border);">
-        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:1rem; margin-bottom:0.75rem;">
-          <div>
-            <div class="section-kicker" style="color:var(--sage);">Overall Readiness</div>
-            <h2 id="overall-title" style="margin:0; font-size:1.5rem;">0 / 0 Completed (0%)</h2>
+    <!-- Top Readiness Overview Grid: Circular Ring + Up Next Smart Card -->
+    <section class="overview-grid" id="overview-sentinel" aria-label="Checklist readiness overview">
+      <div class="card ring-card">
+        <div class="ring" aria-hidden="true">
+          <svg viewBox="0 0 132 132">
+            <defs>
+              <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2b6757"/>
+                <stop offset="100%" stop-color="#53aa8f"/>
+              </linearGradient>
+            </defs>
+            <circle class="ring-track" cx="66" cy="66" r="54"/>
+            <circle class="ring-fill" id="ring-circle" cx="66" cy="66" r="54" stroke-dasharray="339.292" stroke-dashoffset="339.292"/>
+          </svg>
+          <div class="ring-label">
+            <span class="ring-pct" id="ring-pct">0%</span>
+            <span class="ring-sub">Ready</span>
           </div>
-          <div id="phase-pills" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div>
         </div>
-        <div class="progress-track">
-          <div class="progress-fill" id="overall-bar" style="width:0%;"></div>
+        <div>
+          <div class="section-kicker" style="color:var(--sage);">Overall Readiness</div>
+          <h2 id="overall-title" style="margin-bottom:0.35rem; font-size:1.45rem;">0 of 53 Done</h2>
+          <p id="overall-sub" style="margin:0; font-size:0.88rem; color:var(--ink-muted);">
+            Check off items as you go—progress saves automatically on this device and syncs with the Overview hub.
+          </p>
+        </div>
+      </div>
+
+      <div class="card next-card" id="next-card">
+        <div class="section-kicker" style="color:var(--clay);">Up Next Recommended Action</div>
+        <h3 id="next-title">Loading your next step…</h3>
+        <p id="next-detail"></p>
+        <div class="next-actions no-print">
+          <button type="button" class="btn btn--primary btn--sm" id="next-done-btn">✓ Mark Done</button>
+          <button type="button" class="btn btn--secondary btn--sm" id="next-jump-btn">Jump to Item ↓</button>
         </div>
       </div>
     </section>
 
-    <!-- Controls: Search + Filters + Add Custom Item -->
-    <section class="section no-print" style="margin-bottom:1.75rem;">
-      <div class="card">
-        <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; justify-content:space-between; margin-bottom:0.9rem;">
-          <input type="search" id="chk-search" class="search-input" placeholder="Search checklist items (e.g. TACO, car seat, peri bottle)..." aria-label="Search checklist items">
-          <div class="filter-bar" id="status-filters" style="margin-bottom:0;">
-            <button type="button" class="filter-chip active" data-state="all">All</button>
-            <button type="button" class="filter-chip" data-state="todo">Remaining</button>
-            <button type="button" class="filter-chip" data-state="done">Completed</button>
-          </div>
-        </div>
+    <!-- 5-Phase Visual Stepper -->
+    <nav class="phase-stepper no-print" id="phase-stepper" aria-label="Checklist phases"></nav>
 
-        <div class="filter-bar" id="tag-filters" style="margin-bottom:0.95rem;">
-          <button type="button" class="filter-chip active" data-tag="all">All Categories</button>
-          <button type="button" class="filter-chip" data-tag="decision">Decisions</button>
-          <button type="button" class="filter-chip" data-tag="packing">Packing &amp; Gear</button>
-          <button type="button" class="filter-chip" data-tag="sleep">🌙 Sleep-Savers</button>
-          <button type="button" class="filter-chip" data-tag="mom">Mom</button>
-          <button type="button" class="filter-chip" data-tag="infant">Infant</button>
-          <button type="button" class="filter-chip" data-tag="partner">Partner</button>
+    <!-- Search, Filters & Collapsible Add-Custom-Item Drawer -->
+    <section class="card controls-card no-print" aria-label="Checklist filters">
+      <div class="controls-row" style="margin-bottom:0.85rem;">
+        <input type="search" id="chk-search" class="search-input" placeholder="Search checklist items (e.g. TACO, peanut ball, car seat, sitz)..." aria-label="Search checklist items">
+        <div class="filter-bar" id="status-filters" style="margin-bottom:0;">
+          <button type="button" class="filter-chip active" data-state="all">All</button>
+          <button type="button" class="filter-chip" data-state="todo">Remaining</button>
+          <button type="button" class="filter-chip" data-state="done">Completed</button>
         </div>
+      </div>
 
-        <!-- Add Custom Item Form -->
-        <form id="custom-item-form" style="display:flex; flex-wrap:wrap; gap:0.5rem; padding-top:0.9rem; border-top:1px dashed var(--border);">
-          <input type="text" id="custom-title" class="decision-note" placeholder="Add your own personal checklist item (e.g., Pack hospital insurance card &amp; OB phone number)..." required style="flex:2; min-width:240px;">
+      <div class="filter-bar" id="tag-filters" style="margin-bottom:0;">
+        <button type="button" class="filter-chip active" data-tag="all">All Categories</button>
+        <button type="button" class="filter-chip" data-tag="decision">Decisions</button>
+        <button type="button" class="filter-chip" data-tag="packing">Packing &amp; Gear</button>
+        <button type="button" class="filter-chip" data-tag="sleep">🌙 Sleep-Savers</button>
+        <button type="button" class="filter-chip" data-tag="mom">Mom</button>
+        <button type="button" class="filter-chip" data-tag="infant">Infant</button>
+        <button type="button" class="filter-chip" data-tag="partner">Partner</button>
+      </div>
+
+      <div class="module-toolbar">
+        <span class="hint" id="filter-count">Showing all 5 phases</span>
+        <button type="button" class="btn btn--secondary btn--sm" id="expand-phases-btn">Expand all phases</button>
+        <button type="button" class="btn btn--secondary btn--sm" id="collapse-phases-btn">Collapse all</button>
+      </div>
+
+      <details class="add-toggle">
+        <summary>+ Add your own personal checklist item</summary>
+        <form id="custom-item-form">
+          <input type="text" id="custom-title" class="decision-note" placeholder="e.g., Pack hospital insurance card &amp; OB phone number..." required style="flex:2; min-width:240px;">
           <select id="custom-phase" class="decision-note" style="flex:0 1 210px;" aria-label="Choose phase">
             <option value="phase-1">Phase 1: Weeks 28–34</option>
             <option value="phase-2">Phase 2: Stage Home</option>
@@ -100,10 +143,10 @@
           </select>
           <button type="submit" class="btn btn--primary btn--sm">+ Add Item</button>
         </form>
-      </div>
+      </details>
     </section>
 
-    <!-- Checklist Phases Render Container -->
+    <!-- Collapsible Phase Cards Container -->
     <div id="checklist-root"></div>
   </main>
 
@@ -124,10 +167,40 @@
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       const root = document.getElementById("checklist-root");
+      const stepper = document.getElementById("phase-stepper");
       const overallTitle = document.getElementById("overall-title");
-      const overallBar = document.getElementById("overall-bar");
-      const phasePills = document.getElementById("phase-pills");
+      const overallSub = document.getElementById("overall-sub");
+      const ringCircle = document.getElementById("ring-circle");
+      const ringPct = document.getElementById("ring-pct");
+      const stickyWrap = document.getElementById("sticky-progress");
+      const stickyText = document.getElementById("sticky-text");
+      const stickyBar = document.getElementById("sticky-bar");
+      const stickyPct = document.getElementById("sticky-pct");
+      const nextTitle = document.getElementById("next-title");
+      const nextDetail = document.getElementById("next-detail");
+      const nextDoneBtn = document.getElementById("next-done-btn");
+      const nextJumpBtn = document.getElementById("next-jump-btn");
+      const filterCount = document.getElementById("filter-count");
       const searchInput = document.getElementById("chk-search");
+
+      const RING_CIRCUMFERENCE = 2 * Math.PI * 54;
+      const SHORT_NAMES = [
+        "Weeks 28–34 Align",
+        "Stage Home & Files",
+        "Hospital Bags",
+        "Labor Day Protocol",
+        "First 28 Days Home"
+      ];
+      const TAG_LABELS = {
+        decision: "Decision",
+        packing: "Packing",
+        sleep: "Sleep-Saver",
+        mom: "Mom",
+        infant: "Infant",
+        partner: "Partner",
+        custom: "Custom"
+      };
+      const ACCENT_PRIORITY = ["decision", "packing", "sleep", "mom", "infant", "partner", "custom"];
 
       let checkedMap = window.BNCHub.getChecklistState();
       let customItems = [];
@@ -137,9 +210,12 @@
         customItems = [];
       }
 
+      // Track collapsed phases cleanly (Phase 1 open by default; others open too on desktop or toggleable)
+      const collapsedPhases = new Set(["phase-3", "phase-4", "phase-5"]);
       let stateFilter = "all";
       let tagFilter = "all";
       let query = "";
+      let currentNextItem = null;
 
       function saveCustom() {
         localStorage.setItem(window.BNCHub.CUSTOM_ITEMS_KEY, JSON.stringify(customItems));
@@ -152,37 +228,98 @@
         });
       }
 
-      const TAG_LABELS = {
-        decision: "Decision",
-        packing: "Packing",
-        sleep: "Sleep-Saver",
-        mom: "Mom",
-        infant: "Infant",
-        partner: "Partner",
-        custom: "Custom"
-      };
+      function primaryAccent(tags) {
+        for (const t of ACCENT_PRIORITY) {
+          if ((tags || []).includes(t)) return t;
+        }
+        return "custom";
+      }
 
       function render() {
         const phases = getAllPhasesWithCustom();
         let totalAll = 0;
         let doneAll = 0;
+        let visibleTotal = 0;
+        let firstIncompletePhaseId = null;
+        currentNextItem = null;
 
-        phasePills.innerHTML = "";
+        phases.forEach((phase) => {
+          phase.items.forEach((item) => {
+            totalAll++;
+            if (checkedMap[item.id]) {
+              doneAll++;
+            } else {
+              if (!firstIncompletePhaseId) firstIncompletePhaseId = phase.id;
+              if (!currentNextItem) currentNextItem = { phaseId: phase.id, item };
+            }
+          });
+        });
+
+        // Update Ring & Sticky Progress
+        const pctAll = totalAll ? Math.round((doneAll / totalAll) * 100) : 0;
+        ringCircle.style.strokeDashoffset = String(RING_CIRCUMFERENCE * (1 - pctAll / 100));
+        ringPct.textContent = pctAll + "%";
+        overallTitle.textContent = `${doneAll} of ${totalAll} Done`;
+        overallSub.textContent =
+          doneAll === totalAll && totalAll > 0
+            ? "Every single item is checked off—you're fully prepared!"
+            : `${totalAll - doneAll} remaining across 5 chronological phases. Progress auto-saves on this device.`;
+        stickyText.textContent = `${doneAll} / ${totalAll} completed`;
+        stickyBar.style.width = pctAll + "%";
+        stickyPct.textContent = pctAll + "%";
+
+        // Update "Up Next" Smart Card
+        if (currentNextItem) {
+          nextTitle.textContent = currentNextItem.item.title;
+          nextDetail.textContent = currentNextItem.item.detail || "";
+          nextDoneBtn.style.display = "";
+          nextJumpBtn.style.display = "";
+        } else {
+          nextTitle.textContent = "🎉 All checklist items completed!";
+          nextDetail.textContent = "You've checked off every decision, bag item, and safety rule across all 5 phases.";
+          nextDoneBtn.style.display = "none";
+          nextJumpBtn.style.display = "none";
+        }
+
+        // Render 5-Phase Visual Stepper
+        stepper.innerHTML = "";
+        phases.forEach((phase, idx) => {
+          const pTotal = phase.items.length;
+          const pDone = phase.items.filter((i) => !!checkedMap[i.id]).length;
+          const pPct = pTotal ? Math.round((pDone / pTotal) * 100) : 0;
+          const isComplete = pTotal > 0 && pDone === pTotal;
+          const isCurrent = phase.id === firstIncompletePhaseId;
+
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "step" + (isComplete ? " is-complete" : isCurrent ? " is-current" : "");
+          btn.innerHTML = `
+            <div class="step-top">
+              <span class="step-num">${isComplete ? "✓" : idx + 1}</span>
+              <span class="step-name">${SHORT_NAMES[idx] || phase.title}</span>
+            </div>
+            <div class="mini-track"><div class="mini-fill" style="width:${pPct}%;"></div></div>
+            <span class="step-count">${pDone} / ${pTotal} (${pPct}%)</span>
+          `;
+          btn.addEventListener("click", () => {
+            collapsedPhases.delete(phase.id);
+            render();
+            const target = document.getElementById(phase.id);
+            if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+          stepper.appendChild(btn);
+        });
+
+        // Render Collapsible Phase Cards
         root.innerHTML = "";
+        const isFiltering = Boolean(query || stateFilter !== "all" || tagFilter !== "all");
 
         phases.forEach((phase, idx) => {
-          const phaseTotal = phase.items.length;
-          const phaseDone = phase.items.filter((i) => !!checkedMap[i.id]).length;
-          totalAll += phaseTotal;
-          doneAll += phaseDone;
+          const pTotal = phase.items.length;
+          const pDone = phase.items.filter((i) => !!checkedMap[i.id]).length;
+          const pPct = pTotal ? Math.round((pDone / pTotal) * 100) : 0;
+          const isComplete = pTotal > 0 && pDone === pTotal;
 
-          const pPill = document.createElement("a");
-          pPill.href = "#" + phase.id;
-          pPill.className = phaseDone === phaseTotal && phaseTotal > 0 ? "pill pill--sage" : "pill";
-          pPill.textContent = `P${idx + 1}: ${phaseDone}/${phaseTotal}`;
-          phasePills.appendChild(pPill);
-
-          // Filter items for display
           const visibleItems = phase.items.filter((item) => {
             const isDone = !!checkedMap[item.id];
             if (stateFilter === "done" && !isDone) return false;
@@ -195,34 +332,59 @@
             return true;
           });
 
-          if (visibleItems.length === 0 && (query || stateFilter !== "all" || tagFilter !== "all")) {
-            return;
-          }
+          visibleTotal += visibleItems.length;
+          if (visibleItems.length === 0 && isFiltering) return;
 
-          const sec = document.createElement("section");
-          sec.className = "section";
-          sec.id = phase.id;
+          const isCollapsed = !isFiltering && collapsedPhases.has(phase.id);
+          const card = document.createElement("section");
+          card.className = "phase-card" + (isComplete ? " is-complete" : "") + (isCollapsed ? " is-collapsed" : "");
+          card.id = phase.id;
 
-          const pctPhase = phaseTotal ? Math.round((phaseDone / phaseTotal) * 100) : 0;
-
-          sec.innerHTML = `
-            <div class="section-header" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:0.75rem;">
-              <div>
-                <div class="section-kicker">${phase.badge}</div>
-                <h2 style="margin-bottom:0.25rem;">${phase.title}</h2>
-                <p style="margin:0; font-size:0.9rem; color:var(--ink-muted);">${phase.subtitle}</p>
-              </div>
-              <span class="pill ${phaseDone === phaseTotal ? "pill--sage" : "pill--clay"}">${phaseDone} / ${phaseTotal} (${pctPhase}%)</span>
+          const head = document.createElement("div");
+          head.className = "phase-head";
+          head.setAttribute("role", "button");
+          head.setAttribute("tabindex", "0");
+          head.setAttribute("aria-expanded", String(!isCollapsed));
+          head.innerHTML = `
+            <span class="phase-num">${isComplete ? "✓" : idx + 1}</span>
+            <div class="phase-meta">
+              <div class="phase-kicker">${phase.badge}</div>
+              <h2 class="phase-title">${phase.title}</h2>
+              <p class="phase-sub">${phase.subtitle}</p>
             </div>
+            <div class="phase-progress">
+              <span style="font-size:0.8rem; font-weight:700; color:${isComplete ? "var(--sage)" : "var(--ink-muted)"};">${pDone} / ${pTotal} (${pPct}%)</span>
+              <div class="mini-track"><div class="mini-fill" style="width:${pPct}%;"></div></div>
+            </div>
+            <span class="module-chevron">${window.BNCHub.CHEVRON_SVG}</span>
           `;
+
+          const togglePhase = () => {
+            if (collapsedPhases.has(phase.id)) collapsedPhases.delete(phase.id);
+            else collapsedPhases.add(phase.id);
+            render();
+          };
+          head.addEventListener("click", togglePhase);
+          head.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              togglePhase();
+            }
+          });
+          card.appendChild(head);
+
+          const body = document.createElement("div");
+          body.className = "phase-body";
 
           visibleItems.forEach((item) => {
             const isDone = !!checkedMap[item.id];
             const row = document.createElement("label");
             row.className = "check-item" + (isDone ? " is-done" : "");
+            row.id = "item-" + item.id;
+            row.dataset.accent = primaryAccent(item.tags);
 
             const tagsHtml = (item.tags || [])
-              .map((t) => `<span class="tag-mini">${TAG_LABELS[t] || t}</span>`)
+              .map((t) => `<span class="tag-mini" data-tag="${t}">${TAG_LABELS[t] || t}</span>`)
               .join("");
 
             const delBtnHtml = item.custom
@@ -232,8 +394,8 @@
             row.innerHTML = `
               <input type="checkbox" ${isDone ? "checked" : ""} data-id="${item.id}">
               <div class="check-body">
-                <span class="check-title">${item.title}</span>
-                ${item.detail ? `<p class="check-detail">${item.detail}</p>` : ""}
+                <span class="check-title">${window.BNCHub.escapeHtml(item.title)}</span>
+                ${item.detail ? `<p class="check-detail">${window.BNCHub.escapeHtml(item.detail)}</p>` : ""}
                 <div class="check-tags">${tagsHtml}</div>
               </div>
               ${delBtnHtml}
@@ -258,19 +420,56 @@
               });
             }
 
-            sec.appendChild(row);
+            body.appendChild(row);
           });
 
-          root.appendChild(sec);
+          card.appendChild(body);
+          root.appendChild(card);
         });
 
-        if (root.children.length === 0) {
-          root.innerHTML = `<div class="card" style="text-align:center; color:var(--ink-muted);">No checklist items match your current filter or search.</div>`;
-        }
+        filterCount.textContent = isFiltering
+          ? `Showing ${visibleTotal} matching item${visibleTotal === 1 ? "" : "s"}`
+          : `Showing all ${totalAll} items across 5 phases (tap any phase header to collapse/expand)`;
 
-        const pctAll = totalAll ? Math.round((doneAll / totalAll) * 100) : 0;
-        overallTitle.textContent = `${doneAll} / ${totalAll} Completed (${pctAll}%)`;
-        overallBar.style.width = pctAll + "%";
+        if (root.children.length === 0) {
+          root.innerHTML = `<div class="card empty-state"><p style="margin:0;">No checklist items match your current filter or search.</p></div>`;
+        }
+      }
+
+      // Wire "Up Next" actions
+      nextDoneBtn.addEventListener("click", () => {
+        if (!currentNextItem) return;
+        checkedMap[currentNextItem.item.id] = true;
+        window.BNCHub.saveChecklistState(checkedMap);
+        render();
+      });
+      nextJumpBtn.addEventListener("click", () => {
+        if (!currentNextItem) return;
+        collapsedPhases.delete(currentNextItem.phaseId);
+        render();
+        const el = document.getElementById("item-" + currentNextItem.item.id);
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+
+      // Expand / Collapse all phases
+      document.getElementById("expand-phases-btn").addEventListener("click", () => {
+        collapsedPhases.clear();
+        render();
+      });
+      document.getElementById("collapse-phases-btn").addEventListener("click", () => {
+        window.BNC_CHECKLIST_PHASES.forEach((p) => collapsedPhases.add(p.id));
+        render();
+      });
+
+      // Sticky progress bar visibility observer
+      const sentinel = document.getElementById("overview-sentinel");
+      if (sentinel && "IntersectionObserver" in window) {
+        new IntersectionObserver(
+          (entries) => {
+            stickyWrap.classList.toggle("show", !entries[0].isIntersecting);
+          },
+          { threshold: 0.05 }
+        ).observe(sentinel);
       }
 
       // Wire filter controls
@@ -312,6 +511,7 @@
           tags: ["custom"],
           custom: true
         });
+        collapsedPhases.delete(phaseEl.value);
         saveCustom();
         titleEl.value = "";
         render();
