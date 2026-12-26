@@ -64,9 +64,10 @@
 
   function updateThemeButtons() {
     const isNight = document.documentElement.getAttribute("data-theme") === "night";
+    const compact = window.matchMedia("(max-width: 480px)").matches;
     document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
       btn.setAttribute("aria-pressed", String(isNight));
-      btn.innerHTML = isNight ? "☀️ Day" : "🌙 2 a.m. Night";
+      btn.innerHTML = isNight ? "☀️ Day" : compact ? "🌙 Night" : "🌙 2 a.m. Night";
     });
   }
 
@@ -280,8 +281,37 @@
     sections.forEach((sec) => observer.observe(sec));
   }
 
+  /* ---------- Mobile swipe wrappers for wide SVGs & tables ---------- */
+  function setupMobileSwipeContainers() {
+    document.querySelectorAll(".diagram-card svg[viewBox]").forEach((svg) => {
+      const vb = (svg.getAttribute("viewBox") || "").trim().split(/[\s,]+/).map(Number);
+      if (vb.length === 4 && vb[2] >= 600 && !svg.closest(".svg-scroll-wrap")) {
+        svg.setAttribute("data-wide-svg", "true");
+        const hint = document.createElement("div");
+        hint.className = "swipe-hint no-print";
+        hint.setAttribute("aria-hidden", "true");
+        hint.textContent = "← Swipe diagram →";
+        const wrap = document.createElement("div");
+        wrap.className = "svg-scroll-wrap";
+        svg.parentNode.insertBefore(hint, svg);
+        svg.parentNode.insertBefore(wrap, svg);
+        wrap.appendChild(svg);
+      }
+    });
+
+    document.querySelectorAll(".table-wrap").forEach((tw) => {
+      if (tw.previousElementSibling && tw.previousElementSibling.classList.contains("swipe-hint")) return;
+      const hint = document.createElement("div");
+      hint.className = "swipe-hint no-print";
+      hint.setAttribute("aria-hidden", "true");
+      hint.textContent = "← Swipe table →";
+      tw.parentNode.insertBefore(hint, tw);
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     updateThemeButtons();
+    window.matchMedia("(max-width: 480px)").addEventListener("change", updateThemeButtons);
     document.querySelectorAll("[data-theme-toggle]").forEach((btn) =>
       btn.addEventListener("click", () => window.BNCHub.toggleTheme())
     );
@@ -289,12 +319,27 @@
     const menuBtn = document.querySelector("[data-menu-toggle]");
     const navLinks = document.querySelector(".nav-links");
     if (menuBtn && navLinks) {
-      menuBtn.addEventListener("click", () => {
+      const closeMenu = () => {
+        navLinks.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+      };
+      menuBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
         const open = navLinks.classList.toggle("open");
         menuBtn.setAttribute("aria-expanded", String(open));
       });
+      navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
+      document.addEventListener("click", (e) => {
+        if (navLinks.classList.contains("open") && !e.target.closest(".site-header")) {
+          closeMenu();
+        }
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && navLinks.classList.contains("open")) closeMenu();
+      });
     }
 
+    setupMobileSwipeContainers();
     setupCollapsibleModules();
     setupScrollSpy();
     setupMobileToc();
