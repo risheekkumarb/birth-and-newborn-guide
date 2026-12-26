@@ -41,9 +41,21 @@ window.BNC_CHECKLIST_PHASES = [
       },
       {
         id: "p1-ice-practice",
-        title: "Do daily 10–15 min Ice-Cube contraction practice & rehearse partner moves",
-        detail: "Hold 4 ice cubes building from 30s/1m rest up to 90s/30s rest while practicing 4-6 / horse-lip / feather breathing, soft jaw, sacral counter-pressure, double hip squeeze (after 5–6 cm), Rebozo dupatta jiggling, and peanut-ball positions.",
+        title: "Do daily 10–15 min Ice-Cube contraction practice & 4 breathing drills",
+        detail: "Hold 4 ice cubes building from 30s/1m rest up to 90s/30s rest while practicing 4-6, Horse-Lip, Feather & Cleansing breaths and keeping jaw/brow/shoulders soft.",
         tags: ["mom", "partner"]
+      },
+      {
+        id: "p1-partner-rehearsal",
+        title: "Rehearse partner hands-on relief & peanut-ball epidural positions together",
+        detail: "Practice sacral counter-pressure (upward/inward), circular back massage, Double Hip Squeeze (after 5–6 cm), Supported Malasana, asymmetrical lunge, Rebozo dupatta jiggling, Transition fingertip stroking, and 3-stage peanut-ball/pillow positions.",
+        tags: ["partner", "mom"]
+      },
+      {
+        id: "p1-waterbirth-alt",
+        title: "Verify hospital nitrous oxide / TENS availability & India water-birth options (if desired)",
+        detail: "Both laughing gas & TENS have limited availability in India. Water birth centers: Sanctum (Hyderabad), Aastrika (Bangalore), Birth Village (Kerala), select Motherhood/Aster centers.",
+        tags: ["decision", "mom"]
       },
       {
         id: "p1-bf-course",
@@ -250,9 +262,15 @@ window.BNC_CHECKLIST_PHASES = [
         tags: ["partner", "mom"]
       },
       {
+        id: "p4-peanut-ball",
+        title: "If taking an epidural: avoid flat on back — use side-lying Peanut Ball / Pillow positions",
+        detail: "Early (Inlet): knees open, ankles touch. Active 4–5 cm (Mid-Pelvis): knee & ankle aligned + top hip shifts. Transition/Pushing (Outlet): knees in, ankles out/high (no active movement in transition).",
+        tags: ["mom", "partner"]
+      },
+      {
         id: "p4-transition",
         title: "Partner Transition Anchor (7–10 cm) & Two-Phase Pushing Cues",
-        detail: "Expect 'I give up' and remind '~60 min left'; save light fingertip stroking for Transition; try backward-on-toilet 'Dilation Station'. Pushing Phase 1: J-breathing + low 'Aah/Ooh/Om' sounds. Phase 2 (Crowning): pause 1 contraction, short puffs + warm compress.",
+        detail: "Expect 'I give up' and remind '~60 min left'; save light fingertip stroking for Transition; try backward-on-toilet 'Dilation Station'. Pushing Phase 1: J-breathing + low 'Aah/Ooh/Om' sounds. Phase 2 (Crowning): pause 1 contraction, short puffs + warm compress + lithotomy knees-in/ankles-out.",
         tags: ["partner", "mom"]
       },
       {
